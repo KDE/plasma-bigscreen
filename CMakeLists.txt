@@ -92,6 +92,11 @@ set_package_properties(SDL3 PROPERTIES
 )
 
 add_definitions(-DQT_NO_FOREACH -DQT_NO_URL_CAST_FROM_STRING)
+
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 kde_enable_exceptions()
 qcoro_enable_coroutines()
 
