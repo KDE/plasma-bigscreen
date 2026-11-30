@@ -1,48 +1,48 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the plasma-bigscreen package.
 #
 # Martin Schlander <mschlander@opensuse.org>, 2020.
+# SPDX-FileCopyrightText: 2026 Peter N Andreasen <oz1ktx@pm.me>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-15 04:13+0000\n"
-"PO-Revision-Date: 2020-07-22 13:41+0200\n"
-"Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
+"PO-Revision-Date: 2026-11-29 13:27+0100\n"
+"Last-Translator: Peter N Andreasen <oz1ktx@pm.me>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 20.04.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
 #, kde-format
 msgid "Edit Home Screen"
-msgstr ""
+msgstr "Redigér startskærm"
 
 #: contents/ui/FavoritesManager.qml:144
 #: contents/ui/launcher/LauncherHome.qml:189
 #, kde-format
 msgid "Favorites"
-msgstr ""
+msgstr "Favoritter"
 
 #: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:323
 #, kde-format
 msgid "Launcher Sections"
-msgstr ""
+msgstr "Programstarter-sektioner"
 
 #: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:414
-#, fuzzy, kde-format
-#| msgid "Voice Apps"
+#, kde-format
 msgid "Hidden Apps"
-msgstr "Stemmebaserede apps"
+msgstr "Skjulte apps"
 
 #: contents/ui/FavoritesManager.qml:210
 #, kde-format
 msgid "Change Favorites Order"
-msgstr ""
+msgstr "Ændr rækkefølge for favoritter"
 
 #: contents/ui/FavoritesManager.qml:220
 #, kde-format
@@ -50,54 +50,53 @@ msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
 "on the home screen and choose Move."
 msgstr ""
+"For at ændre rækkefølgen af favoritterne, skal du holde vælg-knappen nede på "
+"en favorit på startskærmen og vælge Flyt."
 
 #: contents/ui/FavoritesManager.qml:252
 #, kde-format
 msgid "Add Favorites"
-msgstr ""
+msgstr "Tilføj favoritter"
 
 #: contents/ui/FavoritesManager.qml:292
 #, kde-format
 msgid "Remove Favorites"
-msgstr ""
+msgstr "Fjern favoritter"
 
 #: contents/ui/FavoritesManager.qml:337
-#, fuzzy, kde-format
-#| msgid "Recent"
+#, kde-format
 msgid "Show Recent"
-msgstr "Nylige"
+msgstr "Vis nylige"
 
 #: contents/ui/FavoritesManager.qml:338
 #, kde-format
 msgid "Recently launched applications appear in a row on the home screen"
-msgstr ""
+msgstr "Nyligt startede programmer vises i en række på startskærmen"
 
 #: contents/ui/FavoritesManager.qml:353
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgid "Show Applications"
-msgstr "Programmer"
+msgstr "Vis programmer"
 
 #: contents/ui/FavoritesManager.qml:354
 #, kde-format
 msgid "Non-game applications appear in a row on the home screen"
-msgstr ""
+msgstr "Programmer, der ikke er spil, vises i en række på startskærmen"
 
 #: contents/ui/FavoritesManager.qml:370
-#, fuzzy, kde-format
-#| msgid "Games"
+#, kde-format
 msgid "Show Games"
-msgstr "Spil"
+msgstr "Vis spil"
 
 #: contents/ui/FavoritesManager.qml:371
 #, kde-format
 msgid "Applications in the Game category appear in a row on the home screen"
-msgstr ""
+msgstr "Programmer i kategorien Spil vises i en række på startskærmen"
 
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:36
 #, kde-format
 msgid "Screenshot"
-msgstr ""
+msgstr "Skærmbillede"
 
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:50
 #, kde-format
@@ -107,49 +106,49 @@ msgstr "Lyd"
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:78
 #, kde-format
 msgid "Wi-Fi"
-msgstr ""
+msgstr "Wi-fi"
 
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:93
 #, kde-format
 msgid "Shutdown"
-msgstr ""
+msgstr "Luk ned"
 
 #: contents/ui/homeoverlay/MainColumn.qml:166
 #, kde-format
 msgid "Home"
-msgstr ""
+msgstr "Hjem"
 
 #: contents/ui/homeoverlay/MainColumn.qml:180
 #: contents/ui/indicators/Search.qml:16
 #, kde-format
 msgid "Search"
-msgstr ""
+msgstr "Søg"
 
 #: contents/ui/homeoverlay/MainColumn.qml:197
 #, kde-format
 msgctxt "@action:button Opens an overview of all currently running apps"
 msgid "Tasks"
-msgstr ""
+msgstr "Opgaver"
 
 #: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Controller"
-msgstr ""
+msgstr "Controller"
 
 #: contents/ui/homeoverlay/MainColumn.qml:221
 #, kde-format
 msgid "Currently capturing keys…"
-msgstr ""
+msgstr "Optager i øjeblikket taster…"
 
 #: contents/ui/homeoverlay/MainColumn.qml:221
 #, kde-format
 msgid "Key capture off"
-msgstr ""
+msgstr "Tasteoptagelse fra"
 
 #: contents/ui/homeoverlay/MainColumn.qml:239
 #, kde-format
 msgid "On-screen Keyboard"
-msgstr ""
+msgstr "Skærmtastatur"
 
 #: contents/ui/homeoverlay/MainColumn.qml:258
 #: contents/ui/indicators/Settings.qml:18
@@ -160,34 +159,33 @@ msgstr "Indstillinger"
 #: contents/ui/homeoverlay/TaskDelegate.qml:122
 #, kde-format
 msgid "Hold to close…"
-msgstr ""
+msgstr "Hold nede for at lukke…"
 
 #: contents/ui/homeoverlay/TasksView.qml:109
-#, fuzzy, kde-format
-#| msgid "Voice Apps"
+#, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
-msgstr "Stemmebaserede apps"
+msgstr "Åbne apps"
 
 #: contents/ui/homeoverlay/TasksView.qml:160
 #, kde-format
 msgid "Close all apps"
-msgstr ""
+msgstr "Luk alle apps"
 
 #: contents/ui/indicators/Battery.qml:15
 #, kde-format
 msgid "Battery: %1%"
-msgstr ""
+msgstr "Batteri: %1 %"
 
 #: contents/ui/indicators/GridView.qml:14
 #, kde-format
 msgid "Show app grid"
-msgstr ""
+msgstr "Vis app-gitter"
 
 #: contents/ui/indicators/GridView.qml:14
 #, kde-format
 msgid "Hide app grid"
-msgstr ""
+msgstr "Skjul app-gitter"
 
 #: contents/ui/indicators/KdeConnect.qml:20
 #, kde-format
@@ -197,70 +195,68 @@ msgstr "KDE Connect"
 #: contents/ui/indicators/PairWindow.qml:40
 #, kde-format
 msgid "Accept Pairing Request From %1?"
-msgstr ""
+msgstr "Acceptér anmodning om parring fra %1?"
 
 #: contents/ui/indicators/Shutdown.qml:15
 #, kde-format
 msgid "Exit Bigscreen"
-msgstr ""
+msgstr "Afslut Bigscreen"
 
 #: contents/ui/indicators/Shutdown.qml:15
 #, kde-format
 msgid "Power"
-msgstr ""
+msgstr "Strøm"
 
 #: contents/ui/indicators/Volume.qml:20
-#, fuzzy, kde-format
-#| msgid "Additional Settings:"
+#, kde-format
 msgid "Audio Settings"
-msgstr "Yderligere indstillinger:"
+msgstr "Lydindstillinger"
 
 #: contents/ui/indicators/Wifi.qml:19
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgid "Internet Settings"
-msgstr "Indstillinger"
+msgstr "Internetindstillinger"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:83
 #, kde-format
 msgid "Added %1 to Favorites"
-msgstr ""
+msgstr "Tilføjede %1 til favoritter"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:87
 #, kde-format
 msgid "Removed %1 from Favorites"
-msgstr ""
+msgstr "Fjernede %1 fra favoritter"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:92
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
-msgstr ""
+msgstr "%1 er skjult. Vis den igen fra Redigér startskærm."
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:111
 #, kde-format
 msgid "Move"
-msgstr ""
+msgstr "Flyt"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:114
 #, kde-format
 msgid "Remove from Favorites"
-msgstr ""
+msgstr "Fjern fra favoritter"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:115
 #, kde-format
 msgid "Add to Favorites"
-msgstr ""
+msgstr "Føj til favoritter"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:116
 #, kde-format
 msgid "Hide from Homescreen"
-msgstr ""
+msgstr "Skjul fra startskærm"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:131
 #: contents/ui/launcher/delegates/IconDelegate.qml:275
 #, kde-format
 msgid "Running"
-msgstr ""
+msgstr "Kører"
 
 #: contents/ui/launcher/LauncherHome.qml:227
 #, kde-format
@@ -280,55 +276,53 @@ msgstr "Spil"
 #: contents/ui/main.qml:122
 #, kde-format
 msgid "Controller added: %1"
-msgstr ""
+msgstr "Controller tilføjet: %1"
 
 #: contents/ui/main.qml:126
 #, kde-format
 msgid "Controller removed: %1"
-msgstr ""
+msgstr "Controller fjernet: %1"
 
 #: contents/ui/main.qml:130
 #, kde-format
 msgid "Remote added: %1"
-msgstr ""
+msgstr "Fjernbetjening tilføjet: %1"
 
 #: contents/ui/main.qml:134
 #, kde-format
 msgid "Remote removed: %1"
-msgstr ""
+msgstr "Fjernbetjening fjernet: %1"
 
 #: contents/ui/main.qml:138
 #, kde-format
 msgid "System taking over controller input"
-msgstr ""
+msgstr "Systemet overtager controller-input"
 
 #: contents/ui/main.qml:141
 #, kde-format
 msgid "Application taking over controller input"
-msgstr ""
+msgstr "Programmet overtager controller-input"
 
 #: contents/ui/PowerManagementItem.qml:37
 #, kde-format
 msgctxt "@info"
 msgid "Plasma Bigscreen has enabled system-wide inhibition"
-msgstr ""
+msgstr "Plasma Bigscreen har aktiveret systemomfattende forhindring"
 
 #: contents/ui/search/SearchTextField.qml:24
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search…"
-msgstr ""
+msgstr "Søg…"
 
 #~ msgid "Accept"
 #~ msgstr "Acceptér"
 
 #, fuzzy
-#~| msgid "Applications"
 #~ msgid "Voice Applications"
 #~ msgstr "Programmer"
 
 #, fuzzy
-#~| msgid "close"
 #~ msgid "Close"
 #~ msgstr "luk"
 
