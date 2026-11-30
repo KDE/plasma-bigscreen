@@ -7,6 +7,7 @@ Name[bg]=Управление на входните устройства
 Name[ca]=Gestor d'entrada del Plasma Bigscreen
 Name[ca@valencia]=Gestor d'entrada de Plasma Bigscreen
 Name[cs]=Ovladač vstupů Plasma Bigscreen
+Name[da]=Plasma Bigscreen-inputhåndtering
 Name[de]=Eingabeverarbeitung von Plasma Bigscreen
 Name[el]=Διαχειριστής εισόδου του Plasma Bigscreen
 Name[es]=Controlador de entrada de Plasma Bigscreen
