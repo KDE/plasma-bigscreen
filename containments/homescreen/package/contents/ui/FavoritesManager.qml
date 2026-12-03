@@ -19,7 +19,7 @@ Window {
     id: root
     title: i18n("Edit Home Screen")
 
-    LayerShell.Window.scope: "overlay"
+    LayerShell.Window.scope: "utility"
     LayerShell.Window.anchors: LayerShell.Window.AnchorTop | LayerShell.Window.AnchorLeft | LayerShell.Window.AnchorRight | LayerShell.Window.AnchorBottom
     LayerShell.Window.layer: LayerShell.Window.LayerTop
     LayerShell.Window.exclusionZone: -1
