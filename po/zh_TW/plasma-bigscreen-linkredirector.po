@@ -1,0 +1,76 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+#
+# SPDX-FileCopyrightText: 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"PO-Revision-Date: 2026-12-02 18:15+0900\n"
+"Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
+"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Lokalize 27.03.70\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Kisaragi Hiu"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "mail@kisaragi-hiu.com"
+
+#: main.cpp:27
+#, kde-format
+msgid "Plasma Bigscreen Link Redirector"
+msgstr "Plasma 大螢幕連結重新導向工具"
+
+#: main.cpp:29
+#, kde-format
+msgid "Redirect links to QR codes or KDE Connect devices"
+msgstr "將連結重新導向到 QR code 或是 KDE Connect 裝置"
+
+#: main.cpp:31
+#, kde-format
+msgid "© 2026 Plasma developers"
+msgstr "© 2026 Plasma 開發團隊"
+
+#: Main.qml:66
+#, kde-format
+msgid "Choose a device to send the URL to:"
+msgstr "選擇要傳送網址到哪一台裝置："
+
+#: Main.qml:103
+#, kde-format
+msgctxt "%1 is the device, %2 is the error message returned through dbus"
+msgid "Failed to send URL to %1: %2"
+msgstr "傳送網址到 %1 時失敗了：%2"
+
+#: Main.qml:114
+#, kde-format
+msgctxt "Shown in placeholder message if no devices are reachable"
+msgid "No connected devices"
+msgstr "沒有已連線的裝置"
+
+#: Main.qml:115
+#, kde-format
+msgctxt "Explanation of \"No connected devices\" placeholder"
+msgid "Connect a device or check KDE Connect settings"
+msgstr "請連線裝置，或是檢查 KDE Connect 的設定"
+
+#: Main.qml:138
+#, kde-format
+msgid "Scan the QR code below with a supported device:"
+msgstr "用支援的裝置掃描以下的 QR code："
+
+#: Main.qml:158
+#, kde-format
+msgid "Open in browser"
+msgstr "在瀏覽器開啟"
