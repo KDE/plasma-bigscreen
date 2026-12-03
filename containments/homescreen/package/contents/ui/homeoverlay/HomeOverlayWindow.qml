@@ -18,7 +18,7 @@ import org.kde.layershell as LayerShell
 Window {
     id: window
 
-    LayerShell.Window.scope: "overlay"
+    LayerShell.Window.scope: "utility"
     LayerShell.Window.anchors: LayerShell.Window.AnchorTop | LayerShell.Window.AnchorLeft | LayerShell.Window.AnchorRight | LayerShell.Window.AnchorBottom
     LayerShell.Window.layer: LayerShell.Window.LayerOverlay
     LayerShell.Window.exclusionZone: -1
