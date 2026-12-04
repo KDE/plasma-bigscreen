@@ -10,6 +10,7 @@
 
 // Qt
 #include <QByteArray>
+#include <QDateTime>
 #include <QModelIndex>
 #include <QProcess>
 #include <QRegularExpression>
@@ -216,6 +217,9 @@ ApplicationListSearchModel::ApplicationListSearchModel(QObject *parent, Applicat
     : QSortFilterProxyModel(parent)
     , m_tasksModel(new TaskManager::TasksModel(this))
 {
+    // Match individual windows rather than group parents, which can't be activated
+    m_tasksModel->setGroupMode(TaskManager::TasksModel::GroupDisabled);
+
     setSourceModel(model);
 
     setFilterRole(ApplicationListModel::ApplicationNameRole);
@@ -297,15 +301,28 @@ void ApplicationListSearchModel::maximizeApplication(const QString &storageId)
 
     const QString appIdWithoutDesktopSuffix = storageId.endsWith(QLatin1String(".desktop")) ? storageId.chopped(8) : storageId;
 
+    // If the app has several windows, bring up the most recently used one
+    QModelIndex target;
+    QDateTime targetLastActivated;
     for (int i = 0; i < m_tasksModel->rowCount(); ++i) {
         const QModelIndex idx = m_tasksModel->index(i, 0);
         const QString appId = m_tasksModel->data(idx, TaskManager::AbstractTasksModel::AppId).toString();
-        if (appId == storageId || appId == appIdWithoutDesktopSuffix) {
-            m_tasksModel->requestActivate(idx);
-            if (!m_tasksModel->data(idx, TaskManager::AbstractTasksModel::IsMaximized).toBool()) {
-                m_tasksModel->requestToggleMaximized(idx);
-            }
-            return;
+        if (appId != storageId && appId != appIdWithoutDesktopSuffix) {
+            continue;
         }
+        const QDateTime lastActivated = m_tasksModel->data(idx, TaskManager::AbstractTasksModel::LastActivated).toDateTime();
+        if (!target.isValid() || lastActivated > targetLastActivated) {
+            target = idx;
+            targetLastActivated = lastActivated;
+        }
+    }
+
+    if (!target.isValid()) {
+        return;
+    }
+
+    m_tasksModel->requestActivate(target);
+    if (!m_tasksModel->data(target, TaskManager::AbstractTasksModel::IsMaximized).toBool()) {
+        m_tasksModel->requestToggleMaximized(target);
     }
 }
