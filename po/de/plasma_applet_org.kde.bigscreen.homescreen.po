@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.bigscreen.homescreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-15 04:13+0000\n"
-"PO-Revision-Date: 2026-10-12 11:53+0200\n"
+"PO-Revision-Date: 2026-11-29 17:36+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
 #, kde-format
@@ -36,11 +36,9 @@ msgid "Launcher Sections"
 msgstr "Starter-Abschnitte"
 
 #: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:414
-#, fuzzy, kde-format
-#| msgctxt "As in: These apps are currently opened"
-#| msgid "Open Apps"
+#, kde-format
 msgid "Hidden Apps"
-msgstr "Offene Anwendungen"
+msgstr "Ausgeblendete Anwendungen"
 
 #: contents/ui/FavoritesManager.qml:210
 #, kde-format
@@ -48,16 +46,14 @@ msgid "Change Favorites Order"
 msgstr "Reihenfolge der Favoriten ändern"
 
 #: contents/ui/FavoritesManager.qml:220
-#, fuzzy, kde-format
-#| msgid ""
-#| "To change the order of the favorites, open the launcher and tap and hold "
-#| "an app in the favorites list."
+#, kde-format
 msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
 "on the home screen and choose Move."
 msgstr ""
-"Die Reihenfolge der Favoriten im Starter kann durch Antippen, Halten und "
-"Verschieben der Anwendungssymbole in der Favoritenliste geändert werden."
+"Um die Reihenfolge der Favoriten zu ändern, halten Sie den Auswahlknopf "
+"eines Favoriten auf dem Startbildschirm gedrückt und wählen Sie "
+"„Verschieben“."
 
 #: contents/ui/FavoritesManager.qml:252
 #, kde-format
@@ -192,12 +188,12 @@ msgstr "Akku: %1 %"
 #: contents/ui/indicators/GridView.qml:14
 #, kde-format
 msgid "Show app grid"
-msgstr ""
+msgstr "Anwendungsraster anzeigen"
 
 #: contents/ui/indicators/GridView.qml:14
 #, kde-format
 msgid "Hide app grid"
-msgstr ""
+msgstr "Anwendungsraster ausblenden"
 
 #: contents/ui/indicators/KdeConnect.qml:20
 #, kde-format
@@ -230,50 +226,45 @@ msgid "Internet Settings"
 msgstr "Interneteinstellungen"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:83
-#, fuzzy, kde-format
-#| msgid "Add Favorites"
+#, kde-format
 msgid "Added %1 to Favorites"
-msgstr "Favoriten hinzufügen"
+msgstr "%1 zu Favoriten hinzugefügt"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:87
-#, fuzzy, kde-format
-#| msgid "Remove Favorites"
+#, kde-format
 msgid "Removed %1 from Favorites"
-msgstr "Favoriten entfernen"
+msgstr "%1 aus Favoriten entfernt"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:92
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
-msgstr ""
+msgstr "%1 ausgeblendet. Erneut anzeigen über „Startbildschirm bearbeiten“."
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:111
 #, kde-format
 msgid "Move"
-msgstr ""
+msgstr "Verschieben"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:114
-#, fuzzy, kde-format
-#| msgid "Remove Favorites"
+#, kde-format
 msgid "Remove from Favorites"
-msgstr "Favoriten entfernen"
+msgstr "Aus Favoriten entfernen"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:115
-#, fuzzy, kde-format
-#| msgid "Add Favorites"
+#, kde-format
 msgid "Add to Favorites"
-msgstr "Favoriten hinzufügen"
+msgstr "Zu Favoriten hinzufügen"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:116
-#, fuzzy, kde-format
-#| msgid "Edit Home Screen"
+#, kde-format
 msgid "Hide from Homescreen"
-msgstr "Startbildschirm bearbeiten"
+msgstr "Auf Startbildschirm ausblenden"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:131
 #: contents/ui/launcher/delegates/IconDelegate.qml:275
 #, kde-format
 msgid "Running"
-msgstr ""
+msgstr "Wird ausgeführt"
 
 #: contents/ui/launcher/LauncherHome.qml:227
 #, kde-format

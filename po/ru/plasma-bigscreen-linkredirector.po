@@ -1,0 +1,76 @@
+# Translation of plasma-bigscreen-linkredirector into Russian.
+# This file is distributed under the same license as the plasma-bigscreen package.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen-linkredirector\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"PO-Revision-Date: 2026-12-03 15:15+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
+"Language-Team: Russian <kde-russian@lists.kde.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Александр Яворский"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kekcuha@gmail.com"
+
+#: main.cpp:27
+#, kde-format
+msgid "Plasma Bigscreen Link Redirector"
+msgstr "Перенаправление ссылок Plasma Bigscreen"
+
+#: main.cpp:29
+#, kde-format
+msgid "Redirect links to QR codes or KDE Connect devices"
+msgstr "Перенаправление ссылок в QR-коды или на устройства KDE Connect"
+
+#: main.cpp:31
+#, kde-format
+msgid "© 2026 Plasma developers"
+msgstr "© Разработчики Plasma, 2026"
+
+#: Main.qml:66
+#, kde-format
+msgid "Choose a device to send the URL to:"
+msgstr "Выберите устройство для отправки адреса:"
+
+#: Main.qml:103
+#, kde-format
+msgctxt "%1 is the device, %2 is the error message returned through dbus"
+msgid "Failed to send URL to %1: %2"
+msgstr "Не удалось отправить адрес на %1: %2"
+
+#: Main.qml:114
+#, kde-format
+msgctxt "Shown in placeholder message if no devices are reachable"
+msgid "No connected devices"
+msgstr "Нет подключённых устройств"
+
+#: Main.qml:115
+#, kde-format
+msgctxt "Explanation of \"No connected devices\" placeholder"
+msgid "Connect a device or check KDE Connect settings"
+msgstr "Подключите устройство или проверьте параметры KDE Connect"
+
+#: Main.qml:138
+#, kde-format
+msgid "Scan the QR code below with a supported device:"
+msgstr "Отсканируйте QR-код ниже поддерживаемым устройством:"
+
+#: Main.qml:158
+#, kde-format
+msgid "Open in browser"
+msgstr "Открыть в браузере"
