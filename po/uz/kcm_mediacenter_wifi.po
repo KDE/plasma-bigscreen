@@ -1,0 +1,92 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_mediacenter_wifi\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-20 12:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/delegates/NetworkDelegate.qml:60 ui/DeviceConnectionSidebar.qml:72
+#, kde-format
+msgid "Connected"
+msgstr "Ulangan"
+
+#: ui/DetailsText.qml:33
+#, kde-format
+msgid "IP Address Details"
+msgstr "IP manzil tafsilotlari"
+
+#: ui/DeviceConnectionSidebar.qml:113
+#, kde-format
+msgid "Network information"
+msgstr "Tarmoq maʼlumoti"
+
+#: ui/DeviceConnectionSidebar.qml:124 ui/PasswordDialog.qml:54
+#, kde-format
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: ui/DeviceConnectionSidebar.qml:124
+#, kde-format
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: ui/DeviceConnectionSidebar.qml:155
+#, kde-format
+msgid "Forget network"
+msgstr "Tarmoqni esdan çiqariş"
+
+#: ui/DeviceConnectionSidebar.qml:165
+#, kde-format
+msgid "Are you sure you want to forget the network %1?"
+msgstr "%1 tarmoğini esdan çiqarişni xohlaysizmi?"
+
+#: ui/DeviceConnectionSidebar.qml:188
+#, kde-format
+msgid "Network details"
+msgstr "Tarmoq tafsilotlari"
+
+#: ui/DeviceConnectionSidebar.qml:217
+#, kde-format
+msgid "Speed"
+msgstr "Tezlik"
+
+#: ui/main.qml:26
+#, kde-format
+msgid "Network"
+msgstr "Tarmoq"
+
+#: ui/main.qml:102
+#, kde-format
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#: ui/main.qml:114
+#, kde-format
+msgid "Connections"
+msgstr "Ulanişlar"
+
+#: ui/PasswordDialog.qml:22
+#, kde-format
+msgid "Enter Password For %1"
+msgstr "%1 uçun parolni kiriting"
+
+#: ui/PasswordDialog.qml:34
+#, kde-format
+msgid "Password…"
+msgstr "Parol…"
+
+#: ui/PasswordDialog.qml:59
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"

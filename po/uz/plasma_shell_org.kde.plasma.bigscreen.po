@@ -1,0 +1,173 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_shell_org.kde.plasma.bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:49
+msgid "Layout cannot be changed while widgets are locked"
+msgstr "Vidjetlar qulflangan vaqtda joylaşuvni özgartirib bölmaydi"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:60
+msgid "Wallpaper Type:"
+msgstr "Fon rasmi turi:"
+
+#: contents/configuration/ContainmentConfiguration.qml:41
+msgid "Wallpaper"
+msgstr "Fon rasmi"
+
+#: contents/configuration/ContainmentConfiguration.qml:135
+msgid "Slideshow"
+msgstr "Slayd-şou"
+
+#: contents/lockscreen/LockScreen.qml:53
+msgid "Unlocking failed"
+msgstr "Qulfdan çiqariş muvaffaqiyatsiz tugadi"
+
+#: contents/lockscreen/PasswordDialog.qml:51
+msgid "Password"
+msgstr "Parol"
+
+#: contents/lockscreen/PasswordDialog.qml:81
+msgid "Unlock Screen"
+msgstr "Ekranni qulfdan çiqariş"
+
+#: contents/logout/Logout.qml:152
+msgid "Installing software updates and restarting in 1 second"
+msgid_plural "Installing software updates and restarting in %1 seconds"
+msgstr[0] ""
+"Dasturiy taʼminot yangilanişlari örnatilmoqda va 1 soniyadan söng qayta işga "
+"tuşiriladi"
+msgstr[1] ""
+"Dasturiy taʼminot yangilanişlari örnatilmoqda va %1 soniyadan söng qayta "
+"işga tuşiriladi"
+
+#: contents/logout/Logout.qml:153
+msgid "Restarting in 1 second"
+msgid_plural "Restarting in %1 seconds"
+msgstr[0] "1 soniyadan söng qayta işga tuşiriladi"
+msgstr[1] "%1 soniyadan söng qayta işga tuşiriladi"
+
+#: contents/logout/Logout.qml:155
+msgid "Logging out in 1 second"
+msgid_plural "Logging out in %1 seconds"
+msgstr[0] "1 soniyadan söng tizimdan çiqiladi"
+msgstr[1] "%1 soniyadan söng tizimdan çiqiladi"
+
+#: contents/logout/Logout.qml:158
+msgid "Installing software updates and shutting down in 1 second"
+msgid_plural "Installing software updates and shutting down in %1 seconds"
+msgstr[0] ""
+"Dasturiy taʼminot yangilanişlari örnatilmoqda va 1 soniyadan söng öçiriladi"
+msgstr[1] ""
+"Dasturiy taʼminot yangilanişlari örnatilmoqda va %1 soniyadan söng öçiriladi"
+
+#: contents/logout/Logout.qml:159
+msgid "Shutting down in 1 second"
+msgid_plural "Shutting down in %1 seconds"
+msgstr[0] "1 soniyadan söng öçiriladi"
+msgstr[1] "%1 soniyadan söng öçiriladi"
+
+#: contents/logout/Logout.qml:174
+msgid ""
+"One other user is currently logged in. If the computer is shut down or "
+"restarted, that user may lose work."
+msgid_plural ""
+"%1 other users are currently logged in. If the computer is shut down or "
+"restarted, those users may lose work."
+msgstr[0] ""
+"Hozirda yana bir foydalanuvçi tizimga kirgan. Agar kompyuter öçirilsa yoki "
+"qayta işga tuşirilsa, uşbu foydalanuvçi işini yöqotişi mumkin."
+msgstr[1] ""
+"Hozirda yana %1 ta foydalanuvçi tizimga kirgan. Agar kompyuter öçirilsa yoki "
+"qayta işga tuşirilsa, uşbu foydalanuvçilar işini yöqotişi mumkin."
+
+#: contents/logout/Logout.qml:191
+msgid "When restarted, the computer will enter UEFI firmware settings."
+msgstr ""
+"Qayta işga tuşirilganda, kompyuter UEFI dasturiy taʼminot sozlamalariga "
+"kiradi."
+
+#: contents/logout/Logout.qml:193
+msgid "When restarted, the computer will enter the firmware setup screen."
+msgstr ""
+"Qayta işga tuşirilganda, kompyuter apparat taʼminoti (firmware) sozlaş "
+"ekraniga kiradi."
+
+#: contents/logout/Logout.qml:208
+msgid "When restarted, the computer will enter the boot loader menu."
+msgstr ""
+"Qayta işga tuşirilganda, kompyuter yuklovçi (boot loader) menyusiga kiradi."
+
+#: contents/logout/Logout.qml:221
+msgctxt "%1 is a boot loader entry"
+msgid "When restarted, the computer will switch to %1."
+msgstr "Qayta işga tuşirilganda, kompyuter %1 ga ötadi."
+
+#: contents/logout/Logout.qml:243
+msgctxt "Suspend to RAM"
+msgid "Slee&p"
+msgstr "Kutiş &rejimi"
+
+#: contents/logout/Logout.qml:244
+msgctxt "Suspend to RAM"
+msgid "Slee&p Now"
+msgstr "Hozir kutiş &rejimiga ötiş"
+
+#: contents/logout/Logout.qml:253
+msgid "&Hibernate"
+msgstr "&Gipernatsiya"
+
+#: contents/logout/Logout.qml:254
+msgid "&Hibernate Now"
+msgstr "Hozir &gipernatsiyaga ötiş"
+
+#: contents/logout/Logout.qml:265
+msgctxt "@action:button Keep short"
+msgid "Install Updates and Restart"
+msgstr "Yangilanişlarni örnatiş va qayta işga tuşiriş"
+
+#: contents/logout/Logout.qml:267 contents/logout/Logout.qml:286
+msgid "&Restart"
+msgstr "Qayta &işga tuşiriş"
+
+#: contents/logout/Logout.qml:268 contents/logout/Logout.qml:287
+msgid "&Restart Now"
+msgstr "Hozir qayta &işga tuşiriş"
+
+#: contents/logout/Logout.qml:300
+msgctxt "@action:button Keep short"
+msgid "Install Updates and Shut Down"
+msgstr "Yangilanişlarni örnatiş va öçiriş"
+
+#: contents/logout/Logout.qml:302 contents/logout/Logout.qml:321
+msgid "&Shut Down"
+msgstr "&Öçiriş"
+
+#: contents/logout/Logout.qml:303 contents/logout/Logout.qml:322
+msgid "&Shut Down Now"
+msgstr "Hozir &öçiriş"
+
+#: contents/logout/Logout.qml:334
+msgid "&Log Out"
+msgstr "Tizimdan &çiqiş"
+
+#: contents/logout/Logout.qml:335
+msgid "&Log Out Now"
+msgstr "Hozir tizimdan &çiqiş"
+
+#: contents/logout/Logout.qml:345
+msgid "&Cancel"
+msgstr "&Bekor qiliş"

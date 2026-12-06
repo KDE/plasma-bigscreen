@@ -1,0 +1,65 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_mediacenter_display\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-25 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/ConfirmDialog.qml:16
+#, kde-format
+msgid "Keep display configuration?"
+msgstr "Ekran sozlamalari saqlansinmi?"
+
+#: ui/ConfirmDialog.qml:62
+#, kde-format
+msgid "Will revert to previous configuration in %1 second."
+msgid_plural "Will revert to previous configuration in %1 seconds."
+msgstr[0] "%1 soniyadan söng avvalgi moslamaga qaytariladi."
+msgstr[1] "%1 soniyadan söng avvalgi moslamaga qaytariladi."
+
+#: ui/main.qml:22
+#, kde-format
+msgid "Display Configuration"
+msgstr "Displeyni sozlaş"
+
+#: ui/main.qml:42
+#, kde-format
+msgid "Selected display"
+msgstr "Tanlangan displey"
+
+#: ui/main.qml:74
+#, kde-format
+msgid "Display %1"
+msgstr "Displey %1"
+
+#: ui/main.qml:82
+#, kde-format
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: ui/main.qml:97
+#, kde-format
+msgid "Screen mode (Resolution & Refresh Rate)"
+msgstr "Ekran rejimi (Ruxsat va Yangilaniş çastotasi)"
+
+#: ui/main.qml:137 ui/ScaleDialog.qml:21
+#, kde-format
+msgid "Scale"
+msgstr "Masştablaş"
+
+#: ui/main.qml:138 ui/ScaleDialog.qml:54
+#, kde-format
+msgctxt "Scale percentage"
+msgid "%1%"
+msgstr "%1%"
