@@ -38,6 +38,7 @@
         "Description[tr]": "Sistem duvar kâğıdını değiştirin",
         "Description[ug]": "سىستېما تام قەغىزىنى ئۆزگەرتىدۇ",
         "Description[uk]": "Змінити фонове зображення системи",
+        "Description[uz]": "Tizim fon rasmini özgartiriş",
         "Description[zh_CN]": "更改系统壁纸",
         "Description[zh_TW]": "變更系統桌布",
         "FormFactors": [
@@ -82,6 +83,7 @@
         "Name[tr]": "Duvar Kâğıdı",
         "Name[ug]": "تام قەغەز",
         "Name[uk]": "Фонове зображення",
+        "Name[uz]": "Fon rasmi",
         "Name[zh_CN]": "壁纸",
         "Name[zh_TW]": "桌布"
     },

@@ -48,6 +48,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Büyükekran görünümü ve hissi",
         "Description[ug]": "Plasma چوڭ ئېكرانىنىڭ كۆرۈنۈش ۋە تۇيغۇسى",
         "Description[uk]": "Вигляд і поведінка Плазми для великих екранів",
+        "Description[uz]": "Plasma Bigscreen taşqi körinişi",
         "Description[zh_CN]": "Plasma 大屏幕界面外观设置",
         "Description[zh_TW]": "Plasma 大螢幕外觀及感覺",
         "Id": "org.kde.plasma.bigscreen",
@@ -139,6 +141,7 @@
         "Name[tr]": "Plasma Büyükekran",
         "Name[ug]": "Plasma چوڭ ئېكران",
         "Name[uk]": "Плазма для великих екранів",
+        "Name[uz]": "Plasma Bigscreen (Katta ekran)",
         "Name[zh_CN]": "Plasma 大屏幕",
         "Name[zh_TW]": "Plasma 大螢幕",
         "Version": "1.0",

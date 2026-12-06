@@ -48,6 +48,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
             }
@@ -96,6 +97,7 @@
         "Description[tr]": "TV’ler için Plasma kabuğu",
         "Description[ug]": "تېلېۋىزور ئۈچۈن Plasma Shell",
         "Description[uk]": "Оболонка Плазми для телевізорів",
+        "Description[uz]": "Televizorlar uçun Plasma qobiği",
         "Description[zh_CN]": "适配电视的 Plasma 外壳程序",
         "Description[zh_TW]": "電視用的 Plasma 殼層",
         "Id": "org.kde.plasma.bigscreen",
@@ -146,6 +148,7 @@
         "Name[tr]": "Plasma Büyükekran",
         "Name[ug]": "Plasma چوڭ ئېكران",
         "Name[uk]": "Плазма для великих екранів",
+        "Name[uz]": "Plasma Bigscreen (Katta ekran)",
         "Name[zh_CN]": "Plasma 大屏幕",
         "Name[zh_TW]": "Plasma 大螢幕",
         "Version": "0.1",

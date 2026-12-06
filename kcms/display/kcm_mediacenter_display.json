@@ -43,6 +43,7 @@
         "Description[tr]": "Görüntü Ayarları",
         "Description[ug]": "كۆرسىتىش تەڭشەك",
         "Description[uk]": "Параметри показу",
+        "Description[uz]": "Displeyning moslamalari",
         "Description[zh_CN]": "显示设置",
         "Description[zh_TW]": "顯示器設定",
         "FormFactors": [
@@ -87,6 +88,7 @@
         "Name[tr]": "Görüntü",
         "Name[ug]": "كۆرسەتكۈچ",
         "Name[uk]": "Показ",
+        "Name[uz]": "Displey",
         "Name[zh_CN]": "显示",
         "Name[zh_TW]": "顯示器"
     },

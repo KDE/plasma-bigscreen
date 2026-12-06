@@ -48,6 +48,7 @@
                 "Name[tr]": "Aditya Mehra",
                 "Name[ug]": "Aditya Mehra",
                 "Name[uk]": "Aditya Mehra",
+                "Name[uz]": "Aditya Mehra",
                 "Name[zh_CN]": "Aditya Mehra",
                 "Name[zh_TW]": "Aditya Mehra"
             }
@@ -96,6 +97,7 @@
         "Description[tr]": "Plasma tabanlı TV’ler için ana ekran",
         "Description[ug]": "Plasma ئاساسىدىكى تېلېۋىزور باش ئېكرانى",
         "Description[uk]": "Домашня сторінка для телевізорів на основі Плазми",
+        "Description[uz]": "Plasma asosidagi televizorlar uçun boş ekran",
         "Description[zh_CN]": "基于 Plasma 的电视主屏幕",
         "Description[zh_TW]": "基於 Plasma 的電視用的主畫面",
         "Icon": "plasma",
@@ -146,6 +148,7 @@
         "Name[tr]": "Plasma Büyükekran",
         "Name[ug]": "Plasma چوڭ ئېكران",
         "Name[uk]": "Плазма для великих екранів",
+        "Name[uz]": "Plasma Bigscreen (Katta ekran)",
         "Name[zh_CN]": "Plasma 大屏幕",
         "Name[zh_TW]": "Plasma 大螢幕",
         "Website": "https://plasma-bigscreen.org/"

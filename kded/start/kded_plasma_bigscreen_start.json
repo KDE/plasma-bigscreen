@@ -38,6 +38,7 @@
         "Description[tr]": "Oturum başlangıcı sırasında Plasma Büyükekran başlangıç görevlerini çalıştırın",
         "Description[ug]": "جەريانچاق قوزغالغاندا Plasma چوڭ ئېكرانىنىڭ دەسلەپكى ۋەزىپىسىنى ئىجرا قىلىدۇ",
         "Description[uk]": "Запуск початкових завдань для Plasma Bigscreen під час запуску сеансу",
+        "Description[uz]": "Seans işga tuşganda Plasma Bigscreen uçun dastlabki vazifalarni bajariş",
         "Description[zh_CN]": "会话启动时为 Plasma 大屏幕运行初始任务",
         "Description[zh_TW]": "在工作階段啟動時為 Plasma 大螢幕執行初始工作",
         "Name": "Plasma Bigscreen Start",
@@ -78,6 +79,7 @@
         "Name[tr]": "Plasma Büyükekran Başlangıç",
         "Name[ug]": "Plasma چوڭ ئېكران باشلاش",
         "Name[uk]": "Запуск Plasma Bigscreen",
+        "Name[uz]": "Plasma Bigscreen Start",
         "Name[zh_CN]": "Plasma 大屏幕开始",
         "Name[zh_TW]": "Plasma 大螢幕啟動"
     },
