@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kcm_mediacenter_bigscreen_settings\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 01:08+0000\n"
-"PO-Revision-Date: 2026-08-29 17:27+0100\n"
+"PO-Revision-Date: 2026-12-06 09:56+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -196,7 +196,7 @@ msgctxt ""
 "Clicking links will show a popup that allows sending the link to another "
 "device via KDE Connect or a QR code"
 msgid "Enable Link Redirector"
-msgstr ""
+msgstr "Activar redirector de enlaces"
 
 #: ui/main.qml:175
 #, kde-format
@@ -204,17 +204,19 @@ msgid ""
 "Clicking links will show a popup that allows sending the link to another "
 "device via KDE Connect or a QR code"
 msgstr ""
+"Pulsar en un enlace mostrará una ventana emergente que le permitirá enviar "
+"el enlace a otro dispositivo a través de KDE Connect o un código QR"
 
 #: ui/main.qml:183
 #, kde-format
 msgid "Default web browser"
-msgstr ""
+msgstr "Navegador web por omisión"
 
 #: ui/main.qml:184
 #, kde-format
 msgctxt "When no default web browser is set"
 msgid "Not set"
-msgstr ""
+msgstr "No establecido"
 
 #: ui/main.qml:199
 #, kde-format
