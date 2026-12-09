@@ -1,0 +1,118 @@
+# Czech translations for plasma-bigscreen package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-29 00:47+0000\n"
+"PO-Revision-Date: 2026-12-08 14:30+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: ui/GameControllerSidebar.qml:36
+#, kde-format
+msgid "System navigation"
+msgstr "Systémová navigace"
+
+#: ui/GameControllerSidebar.qml:51
+#, kde-format
+msgid "START button when suppressed"
+msgstr "Tlačítko START, pokud je potlačeno"
+
+#: ui/GameControllerSidebar.qml:52
+#, kde-format
+msgid ""
+"Handle the START button even when input is suppressed (may conflict with "
+"some apps)"
+msgstr ""
+"Reagovat na tlačítko START i v případě, že je zadávání potlačeno (může "
+"docházet ke konfliktům sněkterými aplikacemi)"
+
+#: ui/main.qml:17
+#, kde-format
+msgid "Input"
+msgstr "Vstup"
+
+#: ui/main.qml:105
+#, kde-format
+msgid "Input daemon is not running"
+msgstr "Vstupní démon neběží"
+
+#: ui/main.qml:106
+#, kde-format
+msgid ""
+"Controller and remote settings are only available when plasma-bigscreen-"
+"inputhandler is running"
+msgstr ""
+"Nastavení ovladače a dálkového ovládání jsou k dispozici pouze tehdy, když "
+"běží plasma-bigscreen-inputhandler"
+
+#: ui/main.qml:112
+#, kde-format
+msgid "System Navigation"
+msgstr "Systémová navigace"
+
+#: ui/main.qml:113
+#, kde-format
+msgid ""
+"Navigate the system interface with connected controllers/remotes (apps can "
+"always still use them directly)"
+msgstr ""
+"Procházejte uživatelským rozhraním systému pomocí připojených ovladačů "
+"(aplikace je mohoustále používat přímo)"
+
+#: ui/main.qml:130
+#, kde-format
+msgid "TV remote"
+msgstr "Ovladač TV"
+
+#: ui/main.qml:131
+#, kde-format
+msgid "Navigate the system interface with the connected TV remote (CEC)"
+msgstr ""
+"Procházejte rozhraním systému pomocí dálkového ovladače připojené TV (CEC)"
+
+#: ui/main.qml:150
+#, kde-format
+msgid "Game Controllers"
+msgstr "Herní ovladače"
+
+#: ui/main.qml:160
+#, kde-format
+msgid "Game controllers"
+msgstr "Herní ovladače"
+
+#: ui/main.qml:161
+#, kde-format
+msgid "Use connected game controllers for system navigation"
+msgstr "K ovládání systému použít připojené herní ovladače"
+
+#: ui/main.qml:180
+#, kde-format
+msgid "Automatic input suppression"
+msgstr "Automatické potlačení vstupu"
+
+#: ui/main.qml:181
+#, kde-format
+msgid "Stop controller navigation while another app is using a controller"
+msgstr "Zastavit navigaci v ovladači, pokud jej právě používá jiná aplikace"
+
+#: ui/main.qml:201
+#, kde-format
+msgid "No controllers connected"
+msgstr "Není připojen žádný ovladač"
+
+#: ui/main.qml:202
+#, kde-format
+msgid "Connect a game controller"
+msgstr "Připojit herní ovladač"
