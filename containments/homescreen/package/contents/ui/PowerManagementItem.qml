@@ -13,7 +13,7 @@ import org.kde.plasma.components as PlasmaComponents3
 import org.kde.kirigami as Kirigami
 // import org.kde.kcmutils as KCM
 import org.kde.bigscreen as Bigscreen
-import org.kde.plasma.private.batterymonitor
+import org.kde.plasma.private.inhibition
 import org.kde.plasma.workspace.dbus as DBus
 
 Item {
