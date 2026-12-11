@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-10 05:32+0000\n"
 "PO-Revision-Date: 2025-06-19 09:38+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -115,12 +115,12 @@ msgstr ""
 msgid "Shutdown"
 msgstr ""
 
-#: contents/ui/homeoverlay/MainColumn.qml:166
+#: contents/ui/homeoverlay/MainColumn.qml:165
 #, kde-format
 msgid "Home"
 msgstr ""
 
-#: contents/ui/homeoverlay/MainColumn.qml:180
+#: contents/ui/homeoverlay/MainColumn.qml:179
 #: contents/ui/indicators/Search.qml:16
 #, fuzzy, kde-format
 #| msgctxt "@info:placeholder"
@@ -128,34 +128,34 @@ msgstr ""
 msgid "Search"
 msgstr "Buscar…"
 
-#: contents/ui/homeoverlay/MainColumn.qml:197
+#: contents/ui/homeoverlay/MainColumn.qml:196
 #, fuzzy, kde-format
 #| msgid "Clear Tasks"
 msgctxt "@action:button Opens an overview of all currently running apps"
 msgid "Tasks"
 msgstr "Borrar as tarefas"
 
-#: contents/ui/homeoverlay/MainColumn.qml:220
+#: contents/ui/homeoverlay/MainColumn.qml:219
 #, kde-format
 msgid "Controller"
 msgstr ""
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Currently capturing keys…"
 msgstr ""
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Key capture off"
 msgstr ""
 
-#: contents/ui/homeoverlay/MainColumn.qml:239
+#: contents/ui/homeoverlay/MainColumn.qml:238
 #, kde-format
 msgid "On-screen Keyboard"
 msgstr ""
 
-#: contents/ui/homeoverlay/MainColumn.qml:258
+#: contents/ui/homeoverlay/MainColumn.qml:257
 #: contents/ui/indicators/Settings.qml:18
 #, kde-format
 msgid "Settings"
@@ -166,14 +166,14 @@ msgstr "Configuración"
 msgid "Hold to close…"
 msgstr ""
 
-#: contents/ui/homeoverlay/TasksView.qml:109
+#: contents/ui/homeoverlay/TasksView.qml:108
 #, fuzzy, kde-format
 #| msgid "Voice Apps"
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "Aplicacións de voz"
 
-#: contents/ui/homeoverlay/TasksView.qml:160
+#: contents/ui/homeoverlay/TasksView.qml:159
 #, kde-format
 msgid "Close all apps"
 msgstr ""

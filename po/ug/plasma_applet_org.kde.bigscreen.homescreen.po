@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-10 05:32+0000\n"
 "PO-Revision-Date: 2026-10-03 18:54-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -118,44 +118,44 @@ msgstr "Wi-Fi"
 msgid "Shutdown"
 msgstr "تاقا"
 
-#: contents/ui/homeoverlay/MainColumn.qml:166
+#: contents/ui/homeoverlay/MainColumn.qml:165
 #, kde-format
 msgid "Home"
 msgstr "باش بەت"
 
-#: contents/ui/homeoverlay/MainColumn.qml:180
+#: contents/ui/homeoverlay/MainColumn.qml:179
 #: contents/ui/indicators/Search.qml:16
 #, kde-format
 msgid "Search"
 msgstr "ئىزدە"
 
-#: contents/ui/homeoverlay/MainColumn.qml:197
+#: contents/ui/homeoverlay/MainColumn.qml:196
 #, kde-format
 msgctxt "@action:button Opens an overview of all currently running apps"
 msgid "Tasks"
 msgstr "ۋەزىپە"
 
-#: contents/ui/homeoverlay/MainColumn.qml:220
+#: contents/ui/homeoverlay/MainColumn.qml:219
 #, kde-format
 msgid "Controller"
 msgstr "تىزگىنلىگۈچ"
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Currently capturing keys…"
 msgstr "نۆۋەتتە كۇنۇپكا تۇتۇۋاتىدۇ…"
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Key capture off"
 msgstr "كۇنۇپكا تۇتۇش تاقاق"
 
-#: contents/ui/homeoverlay/MainColumn.qml:239
+#: contents/ui/homeoverlay/MainColumn.qml:238
 #, kde-format
 msgid "On-screen Keyboard"
 msgstr "ئېكران ھەرپتاختىسى"
 
-#: contents/ui/homeoverlay/MainColumn.qml:258
+#: contents/ui/homeoverlay/MainColumn.qml:257
 #: contents/ui/indicators/Settings.qml:18
 #, kde-format
 msgid "Settings"
@@ -166,13 +166,13 @@ msgstr "تەڭشەك"
 msgid "Hold to close…"
 msgstr "تۇتۇپ تۇرۇلسا ياپ…"
 
-#: contents/ui/homeoverlay/TasksView.qml:109
+#: contents/ui/homeoverlay/TasksView.qml:108
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "ئوچۇق ئەپ"
 
-#: contents/ui/homeoverlay/TasksView.qml:160
+#: contents/ui/homeoverlay/TasksView.qml:159
 #, kde-format
 msgid "Close all apps"
 msgstr "ھەممە ئەپنى ياپ"

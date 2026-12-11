@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-10 05:32+0000\n"
 "PO-Revision-Date: 2026-11-05 13:06+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -112,44 +112,44 @@ msgstr "Langaton verkko"
 msgid "Shutdown"
 msgstr "Sammuta"
 
-#: contents/ui/homeoverlay/MainColumn.qml:166
+#: contents/ui/homeoverlay/MainColumn.qml:165
 #, kde-format
 msgid "Home"
 msgstr "Koti"
 
-#: contents/ui/homeoverlay/MainColumn.qml:180
+#: contents/ui/homeoverlay/MainColumn.qml:179
 #: contents/ui/indicators/Search.qml:16
 #, kde-format
 msgid "Search"
 msgstr "Etsi"
 
-#: contents/ui/homeoverlay/MainColumn.qml:197
+#: contents/ui/homeoverlay/MainColumn.qml:196
 #, kde-format
 msgctxt "@action:button Opens an overview of all currently running apps"
 msgid "Tasks"
 msgstr "Tehtävät"
 
-#: contents/ui/homeoverlay/MainColumn.qml:220
+#: contents/ui/homeoverlay/MainColumn.qml:219
 #, kde-format
 msgid "Controller"
 msgstr "Ohjain"
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Currently capturing keys…"
 msgstr "Kaapataan näppäimiä…"
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Key capture off"
 msgstr "Näppäinkaappaus ei käytössä"
 
-#: contents/ui/homeoverlay/MainColumn.qml:239
+#: contents/ui/homeoverlay/MainColumn.qml:238
 #, kde-format
 msgid "On-screen Keyboard"
 msgstr "Näyttönäppäimistö"
 
-#: contents/ui/homeoverlay/MainColumn.qml:258
+#: contents/ui/homeoverlay/MainColumn.qml:257
 #: contents/ui/indicators/Settings.qml:18
 #, kde-format
 msgid "Settings"
@@ -160,13 +160,13 @@ msgstr "Asetukset"
 msgid "Hold to close…"
 msgstr "Sulje pitämällä…"
 
-#: contents/ui/homeoverlay/TasksView.qml:109
+#: contents/ui/homeoverlay/TasksView.qml:108
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "Avoimet sovellukset"
 
-#: contents/ui/homeoverlay/TasksView.qml:160
+#: contents/ui/homeoverlay/TasksView.qml:159
 #, kde-format
 msgid "Close all apps"
 msgstr "Sulje kaikki sovellukset"

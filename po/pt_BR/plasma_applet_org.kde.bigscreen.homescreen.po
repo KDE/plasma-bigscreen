@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-10 05:32+0000\n"
 "PO-Revision-Date: 2026-10-28 09:03-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -117,44 +117,44 @@ msgstr "Wi-Fi"
 msgid "Shutdown"
 msgstr "Desligar"
 
-#: contents/ui/homeoverlay/MainColumn.qml:166
+#: contents/ui/homeoverlay/MainColumn.qml:165
 #, kde-format
 msgid "Home"
 msgstr "Início"
 
-#: contents/ui/homeoverlay/MainColumn.qml:180
+#: contents/ui/homeoverlay/MainColumn.qml:179
 #: contents/ui/indicators/Search.qml:16
 #, kde-format
 msgid "Search"
 msgstr "Pesquisar"
 
-#: contents/ui/homeoverlay/MainColumn.qml:197
+#: contents/ui/homeoverlay/MainColumn.qml:196
 #, kde-format
 msgctxt "@action:button Opens an overview of all currently running apps"
 msgid "Tasks"
 msgstr "Tarefas"
 
-#: contents/ui/homeoverlay/MainColumn.qml:220
+#: contents/ui/homeoverlay/MainColumn.qml:219
 #, kde-format
 msgid "Controller"
 msgstr "Controlador"
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Currently capturing keys…"
 msgstr "Capturando teclas atualmente…"
 
-#: contents/ui/homeoverlay/MainColumn.qml:221
+#: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
 msgid "Key capture off"
 msgstr "Captura de tecla desligada"
 
-#: contents/ui/homeoverlay/MainColumn.qml:239
+#: contents/ui/homeoverlay/MainColumn.qml:238
 #, kde-format
 msgid "On-screen Keyboard"
 msgstr "Teclado na tela"
 
-#: contents/ui/homeoverlay/MainColumn.qml:258
+#: contents/ui/homeoverlay/MainColumn.qml:257
 #: contents/ui/indicators/Settings.qml:18
 #, kde-format
 msgid "Settings"
@@ -165,13 +165,13 @@ msgstr "Configurações"
 msgid "Hold to close…"
 msgstr "Segure para fechar…"
 
-#: contents/ui/homeoverlay/TasksView.qml:109
+#: contents/ui/homeoverlay/TasksView.qml:108
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "Abrir aplicativos"
 
-#: contents/ui/homeoverlay/TasksView.qml:160
+#: contents/ui/homeoverlay/TasksView.qml:159
 #, kde-format
 msgid "Close all apps"
 msgstr "Fechar todos os aplicativos"
