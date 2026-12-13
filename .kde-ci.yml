@@ -4,7 +4,6 @@
 Dependencies:
  - 'on': ['@all']
    'require':
-    'frameworks/kauth': '@latest-kf6'
     'frameworks/kcmutils': '@latest-kf6'
     'frameworks/kcodecs': '@latest-kf6'
     'frameworks/kcompletion': '@latest-kf6'
