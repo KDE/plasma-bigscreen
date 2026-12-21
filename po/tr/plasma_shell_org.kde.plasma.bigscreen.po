@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-15 04:13+0000\n"
-"PO-Revision-Date: 2026-10-22 19:22+0300\n"
+"PO-Revision-Date: 2026-12-20 14:59+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:49
 msgid "Layout cannot be changed while widgets are locked"
@@ -50,9 +50,11 @@ msgstr "Ekran Kilidini Aç"
 msgid "Installing software updates and restarting in 1 second"
 msgid_plural "Installing software updates and restarting in %1 seconds"
 msgstr[0] ""
-"Yazılım güncellemeleri kuruluyor ve 1 saniye içinde yeniden başlatılacak…"
+"1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve yeniden "
+"başlatılacak…"
 msgstr[1] ""
-"Yazılım güncellemeleri kuruluyor ve %1 saniye içinde yeniden başlatılacak…"
+"%1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve yeniden "
+"başlatılacak…"
 
 #: contents/logout/Logout.qml:153
 msgid "Restarting in 1 second"
@@ -69,8 +71,12 @@ msgstr[1] "Oturum, %1 saniye içinde kapatılacak…"
 #: contents/logout/Logout.qml:158
 msgid "Installing software updates and shutting down in 1 second"
 msgid_plural "Installing software updates and shutting down in %1 seconds"
-msgstr[0] "Yazılım güncellemeleri kuruluyor ve 1 saniye içinde kapatılacak…"
-msgstr[1] "Yazılım güncellemeleri kuruluyor ve %1 saniye içinde kapatılacak…"
+msgstr[0] ""
+"1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve sistem "
+"kapatılacak…"
+msgstr[1] ""
+"%1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve sistem "
+"kapatılacak…"
 
 #: contents/logout/Logout.qml:159
 msgid "Shutting down in 1 second"
@@ -89,26 +95,26 @@ msgstr[0] ""
 "Oturum açmış başka bir kullanıcı daha var. Bilgisayar kapatılır veya yeniden "
 "başlatılırsa bu kullanıcının çalışmaları kaybolabilir."
 msgstr[1] ""
-"Oturum açmış %1 bir kullanıcı daha var. Bilgisayar kapatılır veya yeniden "
+"Oturum açmış %1 kullanıcı daha var. Bilgisayar kapatılır veya yeniden "
 "başlatılırsa bu kullanıcının çalışmaları kaybolabilir."
 
 #: contents/logout/Logout.qml:191
 msgid "When restarted, the computer will enter UEFI firmware settings."
-msgstr "Yeniden başlatıldığında bilgisayar, UEFI ayarlarına girecek."
+msgstr "Yeniden başlatıldığında, bilgisayar, UEFI ayarlarına girecek."
 
 #: contents/logout/Logout.qml:193
 msgid "When restarted, the computer will enter the firmware setup screen."
 msgstr ""
-"Yeniden başlatıldığında bilgisayar, donanım yazılımı ayar ekranına girecek."
+"Yeniden başlatıldığında, bilgisayar, donanım yazılımı ayar ekranına girecek."
 
 #: contents/logout/Logout.qml:208
 msgid "When restarted, the computer will enter the boot loader menu."
-msgstr "Yeniden başlatıldığında bilgisayar, önyükleyici menüsüne girecek."
+msgstr "Yeniden başlatıldığında, bilgisayar, ön yükleyici menüsüne girecek."
 
 #: contents/logout/Logout.qml:221
 msgctxt "%1 is a boot loader entry"
 msgid "When restarted, the computer will switch to %1."
-msgstr "Yeniden başlatıldığında bilgisayar, %1 girdisine giriş yapacak."
+msgstr "Yeniden başlatıldığında, bilgisayar, %1 ortamına girecek."
 
 #: contents/logout/Logout.qml:243
 msgctxt "Suspend to RAM"
