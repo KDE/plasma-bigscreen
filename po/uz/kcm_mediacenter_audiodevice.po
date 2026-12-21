@@ -1,0 +1,48 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_audiodevice\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-24 00:45+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/AudioDelegateSidebar.qml:49
+#, kde-format
+msgid "Set as default device"
+msgstr "Standart qurilma sifatida belgilaş"
+
+#: ui/delegates/VolumeObject.qml:53
+#, kde-format
+msgid "Adjust Volume"
+msgstr "Ovoz balandligini sozlaş"
+
+#: ui/delegates/VolumeObject.qml:140
+#, kde-format
+msgctxt "volume percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/main.qml:21
+#, kde-format
+msgid "Audio Devices"
+msgstr "Audio qurilmalari"
+
+#: ui/main.qml:50
+#, kde-format
+msgid "Playback Devices"
+msgstr "Ijro etiş qurilmalari"
+
+#: ui/main.qml:80
+#, kde-format
+msgid "Recording Devices"
+msgstr "Yozib oliş qurilmalari"
