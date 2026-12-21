@@ -35,6 +35,7 @@ Name[sr@latin]=UVC prikazivač
 Name[sv]=UVC-visning
 Name[tr]=UVC Görüntüleyicisi
 Name[uk]=Переглядач UVC
+Name[uz]=UVC köruvçi
 Name[zh_CN]=UVC 查看器
 Name[zh_TW]=UVC 檢視器
 Exec=plasma-bigscreen-uvcviewer
