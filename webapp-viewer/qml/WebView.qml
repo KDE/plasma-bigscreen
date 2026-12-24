@@ -11,6 +11,7 @@ import org.kde.kirigami as Kirigami
 
 import org.kde.bigscreen.webapp as WebApp
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 WebEngineView {
     id: webEngineView
@@ -76,8 +77,8 @@ WebEngineView {
     property int printedPageOrientation: WebEngineView.Portrait
     property int printedPageSizeId: WebEngineView.A4
 
-    Bigscreen.BackHandler.enabled: webEngineView.isFullScreen
-    Bigscreen.BackHandler.onActivated: webEngineView.fullScreenCancelled()
+    BigscreenUI.BackHandler.enabled: webEngineView.isFullScreen
+    BigscreenUI.BackHandler.onActivated: webEngineView.fullScreenCancelled()
 
     settings {
         autoLoadImages: true

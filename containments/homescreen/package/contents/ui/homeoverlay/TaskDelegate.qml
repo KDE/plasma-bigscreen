@@ -7,6 +7,7 @@ import QtQuick.Controls as QQC2
 
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 Bigscreen.ItemDelegate {
     id: root
@@ -15,12 +16,19 @@ Bigscreen.ItemDelegate {
 
     signal closeHomeRequested()
 
-    property bool delegatePressed: false
-    onDelegatePressedChanged: {
-        if (delegatePressed) {
+    // Whether the last press was held long enough that letting go shouldn't activate the task
+    property bool pressWasHeld: false
+
+    onDownChanged: {
+        if (down) {
             closeAnim.restart();
         } else {
             closeAnim.stop();
+            if (closeFactor >= 0.2) {
+                // The click for this press comes right after, before callLater runs
+                pressWasHeld = true;
+                Qt.callLater(() => { pressWasHeld = false; });
+            }
             closeFactor = 0;
         }
     }
@@ -40,42 +48,15 @@ Bigscreen.ItemDelegate {
     opacity: 1 - closeFactor
 
     onClicked: {
+        if (pressWasHeld) {
+            return;
+        }
         tasksModel.minimizeAllTasks();
         tasksModel.requestActivate(tasksModel.makeModelIndex(index));
         root.closeHomeRequested();
     }
 
-    onPressedChanged: {
-        delegatePressed = pressed;
-    }
-
-    Keys.onPressed: (event) => {
-        if (event.isAutoRepeat) {
-            return;
-        }
-        if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {
-            event.accepted = true;
-            delegatePressed = true;
-        } else {
-            event.accepted = false;
-        }
-    }
-    Keys.onReleased: (event) => {
-        if (event.isAutoRepeat) {
-            return;
-        }
-        if (delegatePressed && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter)) {
-            event.accepted = true;
-
-            // Don't "click" unless the user just pressed state was very short
-            if (root.closeFactor < 0.2) {
-                click();
-            }
-            delegatePressed = false;
-        } else {
-            event.accepted = false;
-        }
-    }
+    BigscreenUI.EnterKeyHandler.enabled: true
 
     contentItem: Item {
         ColumnLayout {

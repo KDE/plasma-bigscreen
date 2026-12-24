@@ -118,8 +118,6 @@ AppletConfiguration {
                     configDialog.currentWallpaper = "org.kde.slideshow";
                     configDialog.applyWallpaper();
                 }
-                Keys.onReturnPressed: clicked()
-                Keys.onEnterPressed: clicked()
 
                 contentItem: Image {
                     source: Qt.resolvedUrl("SlideshowThumbnail.png")
@@ -177,12 +175,6 @@ AppletConfiguration {
                     configDialog.currentWallpaper = "org.kde.image";
                     configDialog.wallpaperConfiguration["Image"] = model.source;
                     configDialog.applyWallpaper()
-                }
-                Keys.onReturnPressed: {
-                    clicked();
-                }
-                Keys.onEnterPressed: {
-                    clicked();
                 }
             }
         }

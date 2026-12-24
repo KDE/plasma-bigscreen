@@ -27,9 +27,6 @@ Bigscreen.SidebarOverlay {
     readonly property bool favorite: favoriteIds.includes(storageId)
     property var favoriteIds: []
 
-    // Input is ignored until the select button that opened the drawer is let go so that holding it doesn't also choose the first action
-    property bool armed: false
-
     property Item restoreFocusItem
 
     function restoreFocus() {
@@ -58,16 +55,11 @@ Bigscreen.SidebarOverlay {
         }
         favoriteIds = ids;
 
-        armed = false;
-        armTimer.restart();
         actionList.currentIndex = 0;
         open();
     }
 
     function trigger(action: string) {
-        if (!armed) {
-            return;
-        }
         Bigscreen.NavigationSoundEffects.playClickedSound();
         Bigscreen.NavigationRumble.playConfirmRumble();
         close();
@@ -117,12 +109,6 @@ Bigscreen.SidebarOverlay {
         return list;
     }
 
-    Timer {
-        id: armTimer
-        interval: 1000
-        onTriggered: root.armed = true
-    }
-
     openFocusItem: actionList
 
     header: Bigscreen.SidebarOverlayHeader {
@@ -137,12 +123,6 @@ Bigscreen.SidebarOverlay {
         spacing: Kirigami.Units.smallSpacing
         clip: true
         model: root.actions
-
-        Keys.onReleased: (event) => {
-            if ((event.key === Qt.Key_Return || event.key === Qt.Key_Enter) && !event.isAutoRepeat) {
-                root.armed = true;
-            }
-        }
 
         delegate: Bigscreen.ButtonDelegate {
             required property var modelData

@@ -10,6 +10,7 @@ import QtQuick.Controls as Controls
 
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 import org.kde.plasma.bigscreen.settings
 
@@ -104,13 +105,9 @@ Rectangle {
 
                 width: settingsKCMMenu.width - settingsKCMMenu.leftMargin - settingsKCMMenu.rightMargin
 
-                onClicked: open()
-                Keys.onReturnPressed: {
-                    open()
-                    Bigscreen.NavigationRumble.playConfirmRumble();
-                }
-                Keys.onEnterPressed: {
-                    open()
+                BigscreenUI.EnterKeyHandler.enabled: true
+                onClicked: {
+                    open();
                     Bigscreen.NavigationRumble.playConfirmRumble();
                 }
 

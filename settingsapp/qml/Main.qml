@@ -10,6 +10,7 @@ import QtQuick.Controls as Controls
 
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 import org.kde.plasma.bigscreen.settings
 
@@ -174,7 +175,7 @@ Window {
 
             KeyNavigation.right: pageStack.currentItem
             KeyNavigation.tab: pageStack.currentItem
-            Bigscreen.BackHandler.onActivated: hideOverlay()
+            BigscreenUI.BackHandler.onActivated: hideOverlay()
             
         }
 
@@ -295,7 +296,7 @@ Window {
                 KeyNavigation.backtab: KeyNavigation.left
 
                 // Go up one page if we are on a subpage, otherwise return to the sidebar
-                Bigscreen.BackHandler.onActivated: {
+                BigscreenUI.BackHandler.onActivated: {
                     Bigscreen.NavigationRumble.playCancelRumble();
 
                     if (isSubPage) {

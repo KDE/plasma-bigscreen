@@ -17,6 +17,7 @@ import org.kde.kitemmodels as KItemModels
 
 import "delegates" as Delegates
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 import org.kde.private.biglauncher 1.0
 import org.kde.plasma.private.kicker 0.1 as Kicker
 import org.kde.taskmanager as TaskManager
@@ -63,8 +64,8 @@ FocusScope {
     }
 
     // Back goes to the first row before it opens the home overlay
-    Bigscreen.BackHandler.enabled: root.scrolledDown && root.movingFavorite === null
-    Bigscreen.BackHandler.onActivated: {
+    BigscreenUI.BackHandler.enabled: root.scrolledDown && root.movingFavorite === null
+    BigscreenUI.BackHandler.onActivated: {
         Bigscreen.NavigationRumble.playNavigationRumble();
         root.activateAppView();
     }

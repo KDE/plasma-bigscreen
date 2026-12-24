@@ -77,6 +77,7 @@ find_package(PlasmaWaylandProtocols REQUIRED)
 find_package(Wayland REQUIRED COMPONENTS Client)
 find_package(PkgConfig REQUIRED)
 
+ecm_find_qmlmodule(org.kde.bigscreen.ui 0.1.0 REQUIRED)
 ecm_find_qmlmodule(org.kde.kdeconnect REQUIRED)
 ecm_find_qmlmodule(org.kde.prison REQUIRED)
 

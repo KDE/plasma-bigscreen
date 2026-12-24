@@ -8,6 +8,7 @@ import QtMultimedia
 import QtQuick.Controls as Controls
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 Kirigami.Page {
     id: cameraViewer
@@ -43,7 +44,7 @@ Kirigami.Page {
         fillMode: VideoOutput.PreserveAspectCrop
     }
 
-    Bigscreen.BackHandler.onActivated: pageStack.layers.pop()
+    BigscreenUI.BackHandler.onActivated: pageStack.layers.pop()
 
     Component.onCompleted: {
         // Ensure the page has focus for keyboard events

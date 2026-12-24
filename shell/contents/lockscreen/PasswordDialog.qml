@@ -7,6 +7,7 @@ import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
+import org.kde.bigscreen.ui as BigscreenUI
 import org.kde.plasma.components as PlasmaComponents
 
 Item {
@@ -100,8 +101,7 @@ Item {
             onClicked: {
                 root.submitPassword(passwordInput.text)
             }
-            Keys.onReturnPressed: clicked()
-            Keys.onEnterPressed: clicked()
+            BigscreenUI.EnterKeyHandler.enabled: true
         }
     }
 }

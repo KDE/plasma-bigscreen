@@ -14,6 +14,7 @@ import org.kde.milou as Milou
 import org.kde.kirigami as Kirigami
 import org.kde.layershell as LayerShell
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 Window {
     id: root
@@ -90,7 +91,7 @@ Window {
             }
         }
 
-        Bigscreen.BackHandler.onActivated: root.hideOverlay()
+        BigscreenUI.BackHandler.onActivated: root.hideOverlay()
 
         // Forward key presses to text field, and focus
         Keys.onPressed: (event) => {

@@ -7,6 +7,7 @@ import QtQuick.Controls as QQC2
 
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 import org.kde.plasma.plasmoid
 
 QQC2.Popup {
@@ -22,8 +23,8 @@ QQC2.Popup {
     property alias content: contentControl.contentItem
 
     modal: true
-    Bigscreen.BackHandler.enabled: root.visible
-    Bigscreen.BackHandler.onActivated: root.close()
+    BigscreenUI.BackHandler.enabled: root.visible
+    BigscreenUI.BackHandler.onActivated: root.close()
     Connections {
         enabled: root.visible
         target: Plasmoid

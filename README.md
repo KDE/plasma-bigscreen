@@ -98,6 +98,7 @@ See [this wiki page](https://invent.kde.org/plasma/plasma-bigscreen/-/wikis/Buil
 
 ### Other dependencies
 
+- [Bigscreen UI](https://invent.kde.org/libraries/bigscreen-ui)
 - QCoro
 - SDL (for game controller support)
 - libcec (optional: for TV Controller support)

@@ -12,6 +12,7 @@ import org.kde.plasma.private.nanoshell as NanoShell
 import org.kde.plasma.plasmoid
 import org.kde.private.biglauncher
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 import org.kde.bigscreen.controllerhandler as ControllerHandler
 import org.kde.layershell as LayerShell
 
@@ -68,7 +69,7 @@ Window {
         }
     }
 
-    Bigscreen.BackHandler.onActivated: sidebar.close()
+    BigscreenUI.BackHandler.onActivated: sidebar.close()
 
     Connections {
         target: Shortcuts

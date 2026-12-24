@@ -8,6 +8,7 @@ import QtQuick.Effects
 import org.kde.plasma.plasmoid
 
 import org.kde.kirigami as Kirigami
+import org.kde.bigscreen.ui as BigscreenUI
 
 QQC2.Dialog {
     id: root
@@ -33,8 +34,8 @@ QQC2.Dialog {
 
     onOpened: openFocusItem.forceActiveFocus()
     onRejected: root.close()
-    BackHandler.enabled: root.visible
-    BackHandler.onActivated: root.reject()
+    BigscreenUI.BackHandler.enabled: root.visible
+    BigscreenUI.BackHandler.onActivated: root.reject()
     Connections {
         enabled: root.visible
         target: Plasmoid

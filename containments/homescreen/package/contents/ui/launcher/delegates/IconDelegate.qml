@@ -11,6 +11,7 @@ import QtQuick.Shapes
 import QtQuick.Controls as QQC2
 import QtQuick.Window
 import org.kde.kirigami as Kirigami
+import org.kde.bigscreen.ui as BigscreenUI
 
 QQC2.ItemDelegate {
     id: delegate
@@ -87,12 +88,10 @@ QQC2.ItemDelegate {
     }
 
     property real pressedFactor: 0
-    property bool keyPressed: false
-    readonly property bool appPressed: pressed || keyPressed
-    onAppPressedChanged: {
-        if (appPressed){
+    onDownChanged: {
+        if (down) {
             pressedAnim.restart();
-        } else{
+        } else {
             pressedAnim.stop();
             pressedFactor = 0;
         }
@@ -102,6 +101,9 @@ QQC2.ItemDelegate {
         pressedAnim.stop();
         pressedFactor = 0;
     }
+
+    // Clicks and long presses with the select button go through the same signals as the mouse
+    BigscreenUI.EnterKeyHandler.enabled: true
 
     onPressAndHold: {
         resetPress();
@@ -114,37 +116,6 @@ QQC2.ItemDelegate {
         to: 1
         running: false
         duration: delegate.longPressDuration
-        onFinished: {
-            if (delegate.keyPressed) {
-                delegate.keyPressed = false;
-                delegate.resetPress();
-                delegate.longClick();
-            }
-        }
-    }
-
-    Keys.onPressed: (event) => {
-        if (event.isAutoRepeat){
-            return;
-        }
-        if (event.key == Qt.Key_Return || event.key == Qt.Key_Enter){
-            event.accepted = true;
-            keyPressed = true;
-        } else{
-            event.accepted = false;
-        }
-    }
-    Keys.onReleased: (event) => {
-        if (event.isAutoRepeat){
-            return;
-        }
-        if (keyPressed && (event.key == Qt.Key_Return || event.key == Qt.Key_Enter)){
-            event.accepted = true;
-            keyPressed = false;
-            click();
-        } else{
-            event.accepted = false;
-        }
     }
 
     background: null

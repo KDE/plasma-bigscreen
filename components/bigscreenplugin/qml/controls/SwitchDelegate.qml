@@ -8,6 +8,7 @@ import QtQuick.Controls as QQC2
 
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 T.SwitchDelegate {
     id: root
@@ -107,14 +108,8 @@ T.SwitchDelegate {
     Layout.fillWidth: true
 
     onPressed: root.forceActiveFocus()
-    Keys.onReturnPressed: {
-        click();
-        Bigscreen.NavigationRumble.playConfirmRumble();
-    }
-    Keys.onEnterPressed: {
-        click();
-        Bigscreen.NavigationRumble.playConfirmRumble();
-    }
+    BigscreenUI.EnterKeyHandler.enabled: true
+    onClicked: Bigscreen.NavigationRumble.playConfirmRumble()
 
     onActiveFocusChanged: {
         if (activeFocus) {

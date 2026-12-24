@@ -7,6 +7,7 @@ import QtQuick.Controls as QQC2
 import QtQuick.Effects
 
 import org.kde.kirigami as Kirigami
+import org.kde.bigscreen.ui as BigscreenUI
 
 ItemDelegate {
     id: root
@@ -131,12 +132,7 @@ ItemDelegate {
     }
 
     onPressed: root.forceActiveFocus()
-    Keys.onReturnPressed: {
-        click();
-    }
-    Keys.onEnterPressed: {
-        click();
-    }
+    BigscreenUI.EnterKeyHandler.enabled: true
     onClicked: comboBoxDialog.open()
 
     Accessible.onPressAction: root.clicked()

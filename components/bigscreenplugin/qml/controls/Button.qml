@@ -9,6 +9,7 @@ import QtQuick.Effects
 
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 T.Button {
     id: root
@@ -42,12 +43,7 @@ T.Button {
     }
 
     onPressed: root.forceActiveFocus()
-    Keys.onReturnPressed: {
-        click();
-    }
-    Keys.onEnterPressed: {
-        click();
-    }
+    BigscreenUI.EnterKeyHandler.enabled: true
 
     onActiveFocusChanged: {
         if (activeFocus) {

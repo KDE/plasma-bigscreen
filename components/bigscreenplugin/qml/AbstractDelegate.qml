@@ -13,6 +13,7 @@ import QtQuick.Effects
 import org.kde.plasma.components as PlasmaComponents
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 
 QQC2.ItemDelegate {
     id: delegate
@@ -58,22 +59,7 @@ QQC2.ItemDelegate {
     bottomInset: Kirigami.Units.largeSpacing
 
 
-    Keys.onReturnPressed: function(event){
-        if (handleKeyReturnAsClick){
-            clicked();
-            event.accepted = true;
-        } else {
-            event.accepted = false;
-        }
-    }
-    Keys.onEnterPressed: function(event){
-        if (handleKeyReturnAsClick){
-            clicked();
-            event.accepted = true;
-        } else {
-            event.accepted = false;
-        }
-    }
+    BigscreenUI.EnterKeyHandler.enabled: handleKeyReturnAsClick
 
     contentItem: Item {}
 

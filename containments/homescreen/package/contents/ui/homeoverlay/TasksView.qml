@@ -8,6 +8,7 @@ import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 import org.kde.private.biglauncher
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 import org.kde.bigscreen.controllerhandler as ControllerHandler
 
 import org.kde.taskmanager as TaskManager
@@ -47,7 +48,7 @@ Item {
         to: 1
     }
 
-    Bigscreen.BackHandler.onActivated: close()
+    BigscreenUI.BackHandler.onActivated: close()
 
     onVisibleChanged: {
         if (visible) {

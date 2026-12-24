@@ -8,6 +8,7 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls as QQC2
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.plasmoid
 import org.kde.private.biglauncher
@@ -47,20 +48,17 @@ Item {
             delegate.forceActiveFocus();
         } else if (!activeFocus && local.moverMode) {
             local.moverMode = false;
-            local.allowClose = false;
         }
     }
 
     QtObject {
         id: local
-        property bool allowClose: false
         property bool moverMode: false
         property int originalIndex: -1
     }
 
     function startMoving() {
         local.moverMode = true;
-        local.allowClose = false;
         local.originalIndex = listView.currentIndex;
         root.forceActiveFocus();
         listView.contentXAnimation();
@@ -68,7 +66,6 @@ Item {
 
     function finishMoving() {
         local.moverMode = false;
-        local.allowClose = false;
         delegate.forceActiveFocus();
     }
 
@@ -82,8 +79,8 @@ Item {
         finishMoving();
     }
 
-    Bigscreen.BackHandler.enabled: local.moverMode
-    Bigscreen.BackHandler.onActivated: {
+    BigscreenUI.BackHandler.enabled: local.moverMode
+    BigscreenUI.BackHandler.onActivated: {
         Bigscreen.NavigationRumble.playCancelRumble();
         root.cancelMoving();
     }
@@ -96,17 +93,13 @@ Item {
         }
     }
 
-    function closeMover(event){
-        if (local.moverMode && local.allowClose){
-            Bigscreen.NavigationRumble.playConfirmRumble();
-            finishMoving();
-            event.accepted = true
-        } else{
-            event.accepted = false
-        }
+    // Called by EnterKeyHandler, drops the favorite at its current position
+    function click() {
+        Bigscreen.NavigationRumble.playConfirmRumble();
+        finishMoving();
     }
-    Keys.onReturnPressed: (event) => closeMover(event)
-    Keys.onEnterPressed: (event) => closeMover(event)
+    BigscreenUI.EnterKeyHandler.enabled: local.moverMode
+
     Keys.onLeftPressed: (event) => {
         if (!local.moverMode){
             event.accepted = false;
@@ -137,12 +130,7 @@ Item {
         else event.accepted = false
     }
     Keys.onReleased: (event) => {
-        if (local.moverMode){
-            event.accepted = true
-            if ((event.key == Qt.Key_Return || event.key == Qt.Key_Enter) && !event.isAutoRepeat){
-                local.allowClose = true
-            }
-        }
+        if (local.moverMode) event.accepted = true
         else event.accepted = false
     }
 

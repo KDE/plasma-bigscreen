@@ -12,6 +12,7 @@ import QtQuick.Controls as QQC2
 
 import org.kde.plasma.components as PlasmaComponents
 import org.kde.bigscreen as Bigscreen
+import org.kde.bigscreen.ui as BigscreenUI
 import org.kde.kirigami as Kirigami
 import org.kde.ksvg as KSvg
 
@@ -42,12 +43,7 @@ PlasmaComponents.ToolButton {
         source: button.icon.name
     }
 
-    Keys.onReturnPressed: (event)=> {
-        clicked();
-    }
-    Keys.onEnterPressed: (event)=> {
-        clicked();
-    }
+    BigscreenUI.EnterKeyHandler.enabled: true
 
     onClicked: (event)=> {
         Bigscreen.NavigationSoundEffects.playClickedSound();
