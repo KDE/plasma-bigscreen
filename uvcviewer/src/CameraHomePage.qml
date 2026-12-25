@@ -2,69 +2,50 @@
     SPDX-FileCopyrightText: 2025 Seshan Ravikumar <seshan@sineware.ca>
     SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 */
+
+pragma ComponentBehavior: Bound
+
 import QtQuick
-import QtQuick.Layouts
 import QtMultimedia
-import QtQuick.Controls as Controls
-import org.kde.kirigami as Kirigami
-import org.kde.bigscreen as Bigscreen
 
+import org.kde.bigscreen.ui as BigscreenUI
 
-Kirigami.Page {
-    id: homePage
+BigscreenUI.Page {
+    id: root
+
+    signal cameraSelected(cameraDevice cameraDevice)
+
     title: i18nc("@title", "Select Media Device")
+
     MediaDevices {
         id: mediaDevices
     }
-    ColumnLayout {
+
+    // Stays visible when empty, so that the page keeps focus and can handle the back key
+    BigscreenUI.ListView {
+        id: cameraList
         anchors.fill: parent
-        anchors.margins: Kirigami.Units.largeSpacing
-        ListView {
-            id: cameraList
-            visible: mediaDevices.videoInputs.length > 0
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            model: mediaDevices.videoInputs
-            spacing: Kirigami.Units.smallSpacing
+        focus: true
 
-            focus: true
-            focusPolicy: Qt.StrongFocus
+        model: mediaDevices.videoInputs
 
-            highlightMoveDuration: Kirigami.Units.longDuration
-            highlightFollowsCurrentItem: true
-            keyNavigationEnabled: true
+        delegate: BigscreenUI.ButtonDelegate {
+            required property cameraDevice modelData
 
-            delegate: Bigscreen.ButtonDelegate {
-                width: ListView.view.width
+            width: cameraList.rowWidth
 
-                text: modelData.description
-                description: modelData.id
-                icon.name: "camera-web"
+            text: modelData.description
+            description: modelData.id
+            icon.name: "camera-web"
 
-                onClicked: {
-                    selectCamera(modelData);
-                }
-            }
-        }
-        Kirigami.Heading {
-            visible: mediaDevices.videoInputs.length === 0
-            Layout.fillHeight: true
-            Layout.alignment: Qt.AlignHCenter
-            verticalAlignment: Text.AlignVCenter
-            level: 1
-            text: i18n("No video devices found")
-            opacity: 0.7
-        }
-        Kirigami.Heading {
-            level: 2
-            text: i18n("Plasma Bigscreen UVC Viewer")
-            Layout.alignment: Qt.AlignHCenter
-            opacity: 0.7
+            onClicked: root.cameraSelected(modelData)
         }
     }
-    function selectCamera(cameraDevice) {
-        console.log("Camera selected:", cameraDevice.description);
-        cameraSelected(cameraDevice);
+
+    BigscreenUI.PlaceholderMessage {
+        anchors.centerIn: parent
+        visible: cameraList.count === 0
+        iconName: "camera-web"
+        text: i18n("No video devices found")
     }
-    signal cameraSelected(var cameraDevice)
 }

@@ -24,8 +24,8 @@ target_link_libraries(plasma-bigscreen-uvcviewer
     Qt6::Quick
     Qt6::Qml
     Qt6::Gui
-    Qt6::Widgets
     KF6::I18n
+    KF6::I18nQml
     KF6::CoreAddons
     KF6::IconThemes
 )
