@@ -8,8 +8,6 @@
 
 [ -f /etc/profile ] && . /etc/profile
 
-export QT_ENABLE_GLYPH_CACHE_WORKAROUND=1
-
 export PLASMA_INTEGRATION_USE_PORTAL=1
 export PLASMA_PLATFORM=mediacenter
 export QT_FILE_SELECTORS=mediacenter
