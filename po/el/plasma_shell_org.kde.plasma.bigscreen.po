@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-11-12 23:22+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -32,7 +32,7 @@ msgstr "Τύπος ταπετσαρίας:"
 msgid "Wallpaper"
 msgstr "Ταπετσαρία"
 
-#: contents/configuration/ContainmentConfiguration.qml:135
+#: contents/configuration/ContainmentConfiguration.qml:133
 msgid "Slideshow"
 msgstr "Παρουσίαση διαφανειών"
 
@@ -40,11 +40,11 @@ msgstr "Παρουσίαση διαφανειών"
 msgid "Unlocking failed"
 msgstr "Το ξεκλείδωμα απέτυχε"
 
-#: contents/lockscreen/PasswordDialog.qml:51
+#: contents/lockscreen/PasswordDialog.qml:52
 msgid "Password"
 msgstr "Κωδικός πρόσβασης"
 
-#: contents/lockscreen/PasswordDialog.qml:81
+#: contents/lockscreen/PasswordDialog.qml:82
 msgid "Unlock Screen"
 msgstr "Ξεκλείδωμα οθόνης"
 

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2024-03-27 23:35+0100\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: Asturian <alministradores@softastur.org>\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Wallpaper"
 msgstr ""
 
-#: contents/configuration/ContainmentConfiguration.qml:135
+#: contents/configuration/ContainmentConfiguration.qml:133
 msgid "Slideshow"
 msgstr ""
 
@@ -37,11 +37,11 @@ msgstr ""
 msgid "Unlocking failed"
 msgstr ""
 
-#: contents/lockscreen/PasswordDialog.qml:51
+#: contents/lockscreen/PasswordDialog.qml:52
 msgid "Password"
 msgstr ""
 
-#: contents/lockscreen/PasswordDialog.qml:81
+#: contents/lockscreen/PasswordDialog.qml:82
 msgid "Unlock Screen"
 msgstr ""
 

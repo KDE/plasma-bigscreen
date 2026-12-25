@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-25 01:05+0000\n"
 "PO-Revision-Date: 2026-03-03 17:13+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -57,181 +57,181 @@ msgstr "Plasma Bigscreen Webapp runtime"
 msgid "© 2025 Plasma developers"
 msgstr "© 2025  Disveloppatores de Plasma"
 
-#: qml/WebView.qml:190
+#: qml/WebView.qml:191
 #, kde-format
 msgctxt "@info:status"
 msgid "Entered Full Screen mode"
 msgstr "Entrate a modo de Schermo plen"
 
-#: qml/WebView.qml:191
+#: qml/WebView.qml:192
 #, kde-format
 msgctxt "@action:button"
 msgid "Exit Full Screen (Esc)"
 msgstr "Exi Schermo plen (Esc)"
 
-#: qml/WebView.qml:304
+#: qml/WebView.qml:305
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Play"
 msgstr "Reproduce"
 
-#: qml/WebView.qml:305
+#: qml/WebView.qml:306
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pause"
 msgstr "Pausa"
 
-#: qml/WebView.qml:312
+#: qml/WebView.qml:313
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmute"
 msgstr "Non silente"
 
-#: qml/WebView.qml:313
+#: qml/WebView.qml:314
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Mute"
 msgstr "Silente"
 
-#: qml/WebView.qml:323
+#: qml/WebView.qml:324
 #, kde-format
 msgctxt "@label"
 msgid "Speed"
 msgstr "Velocitate"
 
-#: qml/WebView.qml:346
+#: qml/WebView.qml:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Loop"
 msgstr "Anella"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Exit Fullscreen"
 msgstr "Exi schermo plen"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Enter Fullscreen"
 msgstr "Passa a schermo plen"
 
-#: qml/WebView.qml:366
+#: qml/WebView.qml:367
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Controls"
 msgstr "Cela Controlos"
 
-#: qml/WebView.qml:367
+#: qml/WebView.qml:368
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Controls"
 msgstr "Monstra Controlos"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video"
 msgstr "Aperi video"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio"
 msgstr "Aperi Audio"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video in New Tab"
 msgstr "Aperi video in nove scheda"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio in New Tab"
 msgstr "Aperi Audio in nove scheda"
 
-#: qml/WebView.qml:384
+#: qml/WebView.qml:385
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Video"
 msgstr "Salveguarda video"
 
-#: qml/WebView.qml:390
+#: qml/WebView.qml:391
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Video Link"
 msgstr "Copia ligamine de video"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image"
 msgstr "Aperi imagine"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image in New Tab"
 msgstr "Aperi imagine in nove scheda"
 
-#: qml/WebView.qml:404
+#: qml/WebView.qml:405
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Image"
 msgstr "Salveguarda imagine"
 
-#: qml/WebView.qml:410
+#: qml/WebView.qml:411
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image"
 msgstr "Copia imagine"
 
-#: qml/WebView.qml:416
+#: qml/WebView.qml:417
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image Link"
 msgstr "Copia ligamine de imagine"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link"
 msgstr "Aperi Ligamine"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link in New Window"
 msgstr "Aperi ligamine in nove fenestra"
 
-#: qml/WebView.qml:430
+#: qml/WebView.qml:431
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Link"
 msgstr "Salveguarda ligamine"
 
-#: qml/WebView.qml:436
+#: qml/WebView.qml:437
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link"
 msgstr "Copia Ligamine"
 
-#: qml/WebView.qml:443
+#: qml/WebView.qml:444
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Copia"
 
-#: qml/WebView.qml:449
+#: qml/WebView.qml:450
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Talia"
 
-#: qml/WebView.qml:455
+#: qml/WebView.qml:456
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"

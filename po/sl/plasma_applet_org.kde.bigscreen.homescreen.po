@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:32+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-10-28 07:24+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -18,33 +18,33 @@ msgstr ""
 "%100==4 ? 3 : 0);\n"
 "X-Generator: Poedit 3.10\n"
 
-#: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
+#: contents/ui/FavoritesManager.qml:21 contents/ui/indicators/Favorites.qml:17
 #, kde-format
 msgid "Edit Home Screen"
 msgstr "Uredi domači zaslon"
 
-#: contents/ui/FavoritesManager.qml:144
-#: contents/ui/launcher/LauncherHome.qml:189
+#: contents/ui/FavoritesManager.qml:145
+#: contents/ui/launcher/LauncherHome.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Priljubljeni"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:323
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:317
 #, kde-format
 msgid "Launcher Sections"
 msgstr "Oddelki zaganjalnika"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:414
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:408
 #, kde-format
 msgid "Hidden Apps"
 msgstr "Skrite aplikacije"
 
-#: contents/ui/FavoritesManager.qml:210
+#: contents/ui/FavoritesManager.qml:204
 #, kde-format
 msgid "Change Favorites Order"
 msgstr "Spremeni vrstni red priljubljenih"
 
-#: contents/ui/FavoritesManager.qml:220
+#: contents/ui/FavoritesManager.qml:214
 #, kde-format
 msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
@@ -53,42 +53,42 @@ msgstr ""
 "Če želite spremeniti vrstni red priljubljenih elementov, na začetnem zaslonu "
 "pridržite gumb za izbiro na priljubljenem elementu in izberite Premakni."
 
-#: contents/ui/FavoritesManager.qml:252
+#: contents/ui/FavoritesManager.qml:246
 #, kde-format
 msgid "Add Favorites"
 msgstr "Dodaj priljubljene"
 
-#: contents/ui/FavoritesManager.qml:292
+#: contents/ui/FavoritesManager.qml:286
 #, kde-format
 msgid "Remove Favorites"
 msgstr "Odstrani priljubljene"
 
-#: contents/ui/FavoritesManager.qml:337
+#: contents/ui/FavoritesManager.qml:331
 #, kde-format
 msgid "Show Recent"
 msgstr "Prikaži nedavne"
 
-#: contents/ui/FavoritesManager.qml:338
+#: contents/ui/FavoritesManager.qml:332
 #, kde-format
 msgid "Recently launched applications appear in a row on the home screen"
 msgstr "Nedavno zagnane aplikacije se prikažejo v vrstici na domačem zaslonu"
 
-#: contents/ui/FavoritesManager.qml:353
+#: contents/ui/FavoritesManager.qml:347
 #, kde-format
 msgid "Show Applications"
 msgstr "Pokaži aplikacije"
 
-#: contents/ui/FavoritesManager.qml:354
+#: contents/ui/FavoritesManager.qml:348
 #, kde-format
 msgid "Non-game applications appear in a row on the home screen"
 msgstr "Aplikacije, ki niso igre, se prikažejo v vrstici na domačem zaslonu"
 
-#: contents/ui/FavoritesManager.qml:370
+#: contents/ui/FavoritesManager.qml:364
 #, kde-format
 msgid "Show Games"
 msgstr "Prikaži igre"
 
-#: contents/ui/FavoritesManager.qml:371
+#: contents/ui/FavoritesManager.qml:365
 #, kde-format
 msgid "Applications in the Game category appear in a row on the home screen"
 msgstr "Aplikacije v kategoriji Igre se prikažejo v vrstici na domačem zaslonu"
@@ -156,18 +156,18 @@ msgstr "Zaslonska tipkovnica"
 msgid "Settings"
 msgstr "Nastavitve"
 
-#: contents/ui/homeoverlay/TaskDelegate.qml:122
+#: contents/ui/homeoverlay/TaskDelegate.qml:103
 #, kde-format
 msgid "Hold to close…"
 msgstr "Držite za zapiranje…"
 
-#: contents/ui/homeoverlay/TasksView.qml:108
+#: contents/ui/homeoverlay/TasksView.qml:109
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "Odpri aplikacije"
 
-#: contents/ui/homeoverlay/TasksView.qml:159
+#: contents/ui/homeoverlay/TasksView.qml:160
 #, kde-format
 msgid "Close all apps"
 msgstr "Zapri vse aplikacije"
@@ -217,88 +217,88 @@ msgstr "Nastavitve zvoka"
 msgid "Internet Settings"
 msgstr "Nastavitve interneta"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:83
+#: contents/ui/launcher/AppOptionsDrawer.qml:75
 #, kde-format
 msgid "Added %1 to Favorites"
 msgstr "Dodan %1 k priljubljenim"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:87
+#: contents/ui/launcher/AppOptionsDrawer.qml:79
 #, kde-format
 msgid "Removed %1 from Favorites"
 msgstr "Odstranjen %1 iz priljubljenih"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:92
+#: contents/ui/launcher/AppOptionsDrawer.qml:84
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
 msgstr "%1 skrit. Znova ga prikažite v razdelku Uredi začetni zaslon."
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:111
+#: contents/ui/launcher/AppOptionsDrawer.qml:103
 #, kde-format
 msgid "Move"
 msgstr "Premakni"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:114
+#: contents/ui/launcher/AppOptionsDrawer.qml:106
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Odstrani iz priljubljenih"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:115
+#: contents/ui/launcher/AppOptionsDrawer.qml:107
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Dodaj k priljubljenim"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:116
+#: contents/ui/launcher/AppOptionsDrawer.qml:108
 #, kde-format
 msgid "Hide from Homescreen"
 msgstr "Skrij iz domačega zaslona"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:131
-#: contents/ui/launcher/delegates/IconDelegate.qml:275
+#: contents/ui/launcher/AppOptionsDrawer.qml:117
+#: contents/ui/launcher/delegates/IconDelegate.qml:246
 #, kde-format
 msgid "Running"
 msgstr "V teku"
 
-#: contents/ui/launcher/LauncherHome.qml:227
+#: contents/ui/launcher/LauncherHome.qml:228
 #, kde-format
 msgid "Recent"
 msgstr "Nedavni"
 
-#: contents/ui/launcher/LauncherHome.qml:275
+#: contents/ui/launcher/LauncherHome.qml:276
 #, kde-format
 msgid "Applications"
 msgstr "Aplikacije"
 
-#: contents/ui/launcher/LauncherHome.qml:311
+#: contents/ui/launcher/LauncherHome.qml:312
 #, kde-format
 msgid "Games"
 msgstr "Igre"
 
-#: contents/ui/main.qml:122
+#: contents/ui/main.qml:123
 #, kde-format
 msgid "Controller added: %1"
 msgstr "Dodan krmilnik: %1"
 
-#: contents/ui/main.qml:126
+#: contents/ui/main.qml:127
 #, kde-format
 msgid "Controller removed: %1"
 msgstr "Odstranjen krmilnik: %1"
 
-#: contents/ui/main.qml:130
+#: contents/ui/main.qml:131
 #, kde-format
 msgid "Remote added: %1"
 msgstr "Dodan daljinski: %1"
 
-#: contents/ui/main.qml:134
+#: contents/ui/main.qml:135
 #, kde-format
 msgid "Remote removed: %1"
 msgstr "Odstranjen daljinski: %1"
 
-#: contents/ui/main.qml:138
+#: contents/ui/main.qml:139
 #, kde-format
 msgid "System taking over controller input"
 msgstr "Sistem prevzema vhod krmilnika"
 
-#: contents/ui/main.qml:141
+#: contents/ui/main.qml:142
 #, kde-format
 msgid "Application taking over controller input"
 msgstr "Aplikacija prevzema vhod krmilnika"

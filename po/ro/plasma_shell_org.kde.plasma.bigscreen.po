@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2025-11-28 13:22+0000\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -31,7 +31,7 @@ msgstr "Tip tapet:"
 msgid "Wallpaper"
 msgstr "Tapet"
 
-#: contents/configuration/ContainmentConfiguration.qml:135
+#: contents/configuration/ContainmentConfiguration.qml:133
 msgid "Slideshow"
 msgstr "Diaporamă"
 
@@ -39,11 +39,11 @@ msgstr "Diaporamă"
 msgid "Unlocking failed"
 msgstr ""
 
-#: contents/lockscreen/PasswordDialog.qml:51
+#: contents/lockscreen/PasswordDialog.qml:52
 msgid "Password"
 msgstr "Parolă"
 
-#: contents/lockscreen/PasswordDialog.qml:81
+#: contents/lockscreen/PasswordDialog.qml:82
 msgid "Unlock Screen"
 msgstr "Deblochează ecranul"
 

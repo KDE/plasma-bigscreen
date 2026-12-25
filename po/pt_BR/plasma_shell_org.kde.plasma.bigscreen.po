@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-10-22 09:42-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -31,7 +31,7 @@ msgstr "Tipo de papel de parede:"
 msgid "Wallpaper"
 msgstr "Papel de parede"
 
-#: contents/configuration/ContainmentConfiguration.qml:135
+#: contents/configuration/ContainmentConfiguration.qml:133
 msgid "Slideshow"
 msgstr "Apresentação de slides"
 
@@ -39,11 +39,11 @@ msgstr "Apresentação de slides"
 msgid "Unlocking failed"
 msgstr "Desbloqueio falhou"
 
-#: contents/lockscreen/PasswordDialog.qml:51
+#: contents/lockscreen/PasswordDialog.qml:52
 msgid "Password"
 msgstr "Senha"
 
-#: contents/lockscreen/PasswordDialog.qml:81
+#: contents/lockscreen/PasswordDialog.qml:82
 msgid "Unlock Screen"
 msgstr "Desbloquear a tela"
 

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:32+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-11-03 21:58+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -21,75 +21,75 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 26.11.70\n"
 
-#: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
+#: contents/ui/FavoritesManager.qml:21 contents/ui/indicators/Favorites.qml:17
 #, kde-format
 msgid "Edit Home Screen"
 msgstr "編輯主畫面"
 
-#: contents/ui/FavoritesManager.qml:144
-#: contents/ui/launcher/LauncherHome.qml:189
+#: contents/ui/FavoritesManager.qml:145
+#: contents/ui/launcher/LauncherHome.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "最愛"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:323
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:317
 #, kde-format
 msgid "Launcher Sections"
 msgstr "啟動器區塊"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:414
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:408
 #, kde-format
 msgid "Hidden Apps"
 msgstr "已隱藏的應用程式"
 
-#: contents/ui/FavoritesManager.qml:210
+#: contents/ui/FavoritesManager.qml:204
 #, kde-format
 msgid "Change Favorites Order"
 msgstr "變更最愛順序"
 
-#: contents/ui/FavoritesManager.qml:220
+#: contents/ui/FavoritesManager.qml:214
 #, kde-format
 msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
 "on the home screen and choose Move."
 msgstr "要變更最愛項目的順序，請在主畫面的最愛項目上按住選取按鈕然後選擇移動。"
 
-#: contents/ui/FavoritesManager.qml:252
+#: contents/ui/FavoritesManager.qml:246
 #, kde-format
 msgid "Add Favorites"
 msgstr "新增到最愛"
 
-#: contents/ui/FavoritesManager.qml:292
+#: contents/ui/FavoritesManager.qml:286
 #, kde-format
 msgid "Remove Favorites"
 msgstr "移除最愛"
 
-#: contents/ui/FavoritesManager.qml:337
+#: contents/ui/FavoritesManager.qml:331
 #, kde-format
 msgid "Show Recent"
 msgstr "顯示最近"
 
-#: contents/ui/FavoritesManager.qml:338
+#: contents/ui/FavoritesManager.qml:332
 #, kde-format
 msgid "Recently launched applications appear in a row on the home screen"
 msgstr "讓最近啟動的應用程式顯示於主畫面的一行"
 
-#: contents/ui/FavoritesManager.qml:353
+#: contents/ui/FavoritesManager.qml:347
 #, kde-format
 msgid "Show Applications"
 msgstr "顯示應用程式"
 
-#: contents/ui/FavoritesManager.qml:354
+#: contents/ui/FavoritesManager.qml:348
 #, kde-format
 msgid "Non-game applications appear in a row on the home screen"
 msgstr "讓不是遊戲的應用程式顯示於主畫面的一行"
 
-#: contents/ui/FavoritesManager.qml:370
+#: contents/ui/FavoritesManager.qml:364
 #, kde-format
 msgid "Show Games"
 msgstr "顯示遊戲"
 
-#: contents/ui/FavoritesManager.qml:371
+#: contents/ui/FavoritesManager.qml:365
 #, kde-format
 msgid "Applications in the Game category appear in a row on the home screen"
 msgstr "讓分類為遊戲的應用程式顯示於主畫面的一行"
@@ -157,18 +157,18 @@ msgstr "螢幕上的虛擬鍵盤"
 msgid "Settings"
 msgstr "設定"
 
-#: contents/ui/homeoverlay/TaskDelegate.qml:122
+#: contents/ui/homeoverlay/TaskDelegate.qml:103
 #, kde-format
 msgid "Hold to close…"
 msgstr "按住以關閉…"
 
-#: contents/ui/homeoverlay/TasksView.qml:108
+#: contents/ui/homeoverlay/TasksView.qml:109
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "已開啟應用程式"
 
-#: contents/ui/homeoverlay/TasksView.qml:159
+#: contents/ui/homeoverlay/TasksView.qml:160
 #, kde-format
 msgid "Close all apps"
 msgstr "關閉所有應用程式"
@@ -218,88 +218,88 @@ msgstr "音效設定"
 msgid "Internet Settings"
 msgstr "網際網路設定"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:83
+#: contents/ui/launcher/AppOptionsDrawer.qml:75
 #, kde-format
 msgid "Added %1 to Favorites"
 msgstr "已將 %1 加入最愛"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:87
+#: contents/ui/launcher/AppOptionsDrawer.qml:79
 #, kde-format
 msgid "Removed %1 from Favorites"
 msgstr "已從最愛移除 %1"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:92
+#: contents/ui/launcher/AppOptionsDrawer.qml:84
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
 msgstr "%1 已隱藏。可以用「編輯主畫面」來再次顯示它。"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:111
+#: contents/ui/launcher/AppOptionsDrawer.qml:103
 #, kde-format
 msgid "Move"
 msgstr "移動"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:114
+#: contents/ui/launcher/AppOptionsDrawer.qml:106
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "從最愛中移除"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:115
+#: contents/ui/launcher/AppOptionsDrawer.qml:107
 #, kde-format
 msgid "Add to Favorites"
 msgstr "加入最愛"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:116
+#: contents/ui/launcher/AppOptionsDrawer.qml:108
 #, kde-format
 msgid "Hide from Homescreen"
 msgstr "從主畫面隱藏"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:131
-#: contents/ui/launcher/delegates/IconDelegate.qml:275
+#: contents/ui/launcher/AppOptionsDrawer.qml:117
+#: contents/ui/launcher/delegates/IconDelegate.qml:246
 #, kde-format
 msgid "Running"
 msgstr "執行中"
 
-#: contents/ui/launcher/LauncherHome.qml:227
+#: contents/ui/launcher/LauncherHome.qml:228
 #, kde-format
 msgid "Recent"
 msgstr "最近"
 
-#: contents/ui/launcher/LauncherHome.qml:275
+#: contents/ui/launcher/LauncherHome.qml:276
 #, kde-format
 msgid "Applications"
 msgstr "應用程式"
 
-#: contents/ui/launcher/LauncherHome.qml:311
+#: contents/ui/launcher/LauncherHome.qml:312
 #, kde-format
 msgid "Games"
 msgstr "遊戲"
 
-#: contents/ui/main.qml:122
+#: contents/ui/main.qml:123
 #, kde-format
 msgid "Controller added: %1"
 msgstr "已加入控制器：%1"
 
-#: contents/ui/main.qml:126
+#: contents/ui/main.qml:127
 #, kde-format
 msgid "Controller removed: %1"
 msgstr "已移除控制器：%1"
 
-#: contents/ui/main.qml:130
+#: contents/ui/main.qml:131
 #, kde-format
 msgid "Remote added: %1"
 msgstr "已加入遙控器：%1"
 
-#: contents/ui/main.qml:134
+#: contents/ui/main.qml:135
 #, kde-format
 msgid "Remote removed: %1"
 msgstr "已移除遙控器：%1"
 
-#: contents/ui/main.qml:138
+#: contents/ui/main.qml:139
 #, kde-format
 msgid "System taking over controller input"
 msgstr "系統接收控制器輸入"
 
-#: contents/ui/main.qml:141
+#: contents/ui/main.qml:142
 #, kde-format
 msgid "Application taking over controller input"
 msgstr "應用程式接收控制器輸入"

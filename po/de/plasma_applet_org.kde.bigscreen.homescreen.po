@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.bigscreen.homescreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:32+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-11-29 17:36+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -19,33 +19,33 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 26.08.3\n"
 
-#: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
+#: contents/ui/FavoritesManager.qml:21 contents/ui/indicators/Favorites.qml:17
 #, kde-format
 msgid "Edit Home Screen"
 msgstr "Startbildschirm bearbeiten"
 
-#: contents/ui/FavoritesManager.qml:144
-#: contents/ui/launcher/LauncherHome.qml:189
+#: contents/ui/FavoritesManager.qml:145
+#: contents/ui/launcher/LauncherHome.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Favoriten"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:323
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:317
 #, kde-format
 msgid "Launcher Sections"
 msgstr "Starter-Abschnitte"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:414
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:408
 #, kde-format
 msgid "Hidden Apps"
 msgstr "Ausgeblendete Anwendungen"
 
-#: contents/ui/FavoritesManager.qml:210
+#: contents/ui/FavoritesManager.qml:204
 #, kde-format
 msgid "Change Favorites Order"
 msgstr "Reihenfolge der Favoriten ändern"
 
-#: contents/ui/FavoritesManager.qml:220
+#: contents/ui/FavoritesManager.qml:214
 #, kde-format
 msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
@@ -55,46 +55,46 @@ msgstr ""
 "eines Favoriten auf dem Startbildschirm gedrückt und wählen Sie "
 "„Verschieben“."
 
-#: contents/ui/FavoritesManager.qml:252
+#: contents/ui/FavoritesManager.qml:246
 #, kde-format
 msgid "Add Favorites"
 msgstr "Favoriten hinzufügen"
 
-#: contents/ui/FavoritesManager.qml:292
+#: contents/ui/FavoritesManager.qml:286
 #, kde-format
 msgid "Remove Favorites"
 msgstr "Favoriten entfernen"
 
-#: contents/ui/FavoritesManager.qml:337
+#: contents/ui/FavoritesManager.qml:331
 #, kde-format
 msgid "Show Recent"
 msgstr "Zuletzt verwendete anzeigen"
 
-#: contents/ui/FavoritesManager.qml:338
+#: contents/ui/FavoritesManager.qml:332
 #, kde-format
 msgid "Recently launched applications appear in a row on the home screen"
 msgstr ""
 "Kürzlich gestartete Anwendungen erscheinen in einer Zeile des "
 "Startbildschirms"
 
-#: contents/ui/FavoritesManager.qml:353
+#: contents/ui/FavoritesManager.qml:347
 #, kde-format
 msgid "Show Applications"
 msgstr "Anwendungen anzeigen"
 
-#: contents/ui/FavoritesManager.qml:354
+#: contents/ui/FavoritesManager.qml:348
 #, kde-format
 msgid "Non-game applications appear in a row on the home screen"
 msgstr ""
 "Anwendungen, die keine Spiele sind, erscheinen in einer Zeile auf dem "
 "Startbildschirm"
 
-#: contents/ui/FavoritesManager.qml:370
+#: contents/ui/FavoritesManager.qml:364
 #, kde-format
 msgid "Show Games"
 msgstr "Spiele anzeigen"
 
-#: contents/ui/FavoritesManager.qml:371
+#: contents/ui/FavoritesManager.qml:365
 #, kde-format
 msgid "Applications in the Game category appear in a row on the home screen"
 msgstr ""
@@ -164,18 +164,18 @@ msgstr "Bildschirmtastatur"
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: contents/ui/homeoverlay/TaskDelegate.qml:122
+#: contents/ui/homeoverlay/TaskDelegate.qml:103
 #, kde-format
 msgid "Hold to close…"
 msgstr "Halten, um zu schließen …"
 
-#: contents/ui/homeoverlay/TasksView.qml:108
+#: contents/ui/homeoverlay/TasksView.qml:109
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "Offene Anwendungen"
 
-#: contents/ui/homeoverlay/TasksView.qml:159
+#: contents/ui/homeoverlay/TasksView.qml:160
 #, kde-format
 msgid "Close all apps"
 msgstr "Alle Anwendungen schließen"
@@ -225,88 +225,88 @@ msgstr "Audioeinstellungen"
 msgid "Internet Settings"
 msgstr "Interneteinstellungen"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:83
+#: contents/ui/launcher/AppOptionsDrawer.qml:75
 #, kde-format
 msgid "Added %1 to Favorites"
 msgstr "%1 zu Favoriten hinzugefügt"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:87
+#: contents/ui/launcher/AppOptionsDrawer.qml:79
 #, kde-format
 msgid "Removed %1 from Favorites"
 msgstr "%1 aus Favoriten entfernt"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:92
+#: contents/ui/launcher/AppOptionsDrawer.qml:84
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
 msgstr "%1 ausgeblendet. Erneut anzeigen über „Startbildschirm bearbeiten“."
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:111
+#: contents/ui/launcher/AppOptionsDrawer.qml:103
 #, kde-format
 msgid "Move"
 msgstr "Verschieben"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:114
+#: contents/ui/launcher/AppOptionsDrawer.qml:106
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Aus Favoriten entfernen"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:115
+#: contents/ui/launcher/AppOptionsDrawer.qml:107
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Zu Favoriten hinzufügen"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:116
+#: contents/ui/launcher/AppOptionsDrawer.qml:108
 #, kde-format
 msgid "Hide from Homescreen"
 msgstr "Auf Startbildschirm ausblenden"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:131
-#: contents/ui/launcher/delegates/IconDelegate.qml:275
+#: contents/ui/launcher/AppOptionsDrawer.qml:117
+#: contents/ui/launcher/delegates/IconDelegate.qml:246
 #, kde-format
 msgid "Running"
 msgstr "Wird ausgeführt"
 
-#: contents/ui/launcher/LauncherHome.qml:227
+#: contents/ui/launcher/LauncherHome.qml:228
 #, kde-format
 msgid "Recent"
 msgstr "Zuletzt verwendet"
 
-#: contents/ui/launcher/LauncherHome.qml:275
+#: contents/ui/launcher/LauncherHome.qml:276
 #, kde-format
 msgid "Applications"
 msgstr "Anwendungen"
 
-#: contents/ui/launcher/LauncherHome.qml:311
+#: contents/ui/launcher/LauncherHome.qml:312
 #, kde-format
 msgid "Games"
 msgstr "Spiele"
 
-#: contents/ui/main.qml:122
+#: contents/ui/main.qml:123
 #, kde-format
 msgid "Controller added: %1"
 msgstr "Controller hinzugefügt: %1"
 
-#: contents/ui/main.qml:126
+#: contents/ui/main.qml:127
 #, kde-format
 msgid "Controller removed: %1"
 msgstr "Controller entfernt: %1"
 
-#: contents/ui/main.qml:130
+#: contents/ui/main.qml:131
 #, kde-format
 msgid "Remote added: %1"
 msgstr "Fernbedienung hinzugefügt: %1"
 
-#: contents/ui/main.qml:134
+#: contents/ui/main.qml:135
 #, kde-format
 msgid "Remote removed: %1"
 msgstr "Fernbedienung entfernt: %1"
 
-#: contents/ui/main.qml:138
+#: contents/ui/main.qml:139
 #, kde-format
 msgid "System taking over controller input"
 msgstr "System übernimmt Controllereingaben"
 
-#: contents/ui/main.qml:141
+#: contents/ui/main.qml:142
 #, kde-format
 msgid "Application taking over controller input"
 msgstr "Anwendung übernimmt Controllereingaben"

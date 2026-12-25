@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-25 01:05+0000\n"
 "PO-Revision-Date: 2026-04-11 12:00+0200\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@kde.org>\n"
@@ -57,181 +57,181 @@ msgstr "Plasma Bigscreen prostredie webových aplikácií"
 msgid "© 2025 Plasma developers"
 msgstr "© 2025 vývojári Plasma"
 
-#: qml/WebView.qml:190
+#: qml/WebView.qml:191
 #, kde-format
 msgctxt "@info:status"
 msgid "Entered Full Screen mode"
 msgstr "Vstúpili ste do režimu celej obrazovky"
 
-#: qml/WebView.qml:191
+#: qml/WebView.qml:192
 #, kde-format
 msgctxt "@action:button"
 msgid "Exit Full Screen (Esc)"
 msgstr "Ukončiť celú obrazovku (Esc)"
 
-#: qml/WebView.qml:304
+#: qml/WebView.qml:305
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Play"
 msgstr "Prehrať"
 
-#: qml/WebView.qml:305
+#: qml/WebView.qml:306
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pause"
 msgstr "Pozastaviť"
 
-#: qml/WebView.qml:312
+#: qml/WebView.qml:313
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmute"
 msgstr "Zapnúť zvuk"
 
-#: qml/WebView.qml:313
+#: qml/WebView.qml:314
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Mute"
 msgstr "Stlmiť"
 
-#: qml/WebView.qml:323
+#: qml/WebView.qml:324
 #, kde-format
 msgctxt "@label"
 msgid "Speed"
 msgstr "Rýchlosť"
 
-#: qml/WebView.qml:346
+#: qml/WebView.qml:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Loop"
 msgstr "Opakovanie"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Exit Fullscreen"
 msgstr "Ukončiť celú obrazovku"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Enter Fullscreen"
 msgstr "Prejsť na celú obrazovku"
 
-#: qml/WebView.qml:366
+#: qml/WebView.qml:367
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Controls"
 msgstr "Skryť ovládacie prvky"
 
-#: qml/WebView.qml:367
+#: qml/WebView.qml:368
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Controls"
 msgstr "Zobraziť ovládacie prvky"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video"
 msgstr "Otvoriť video"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio"
 msgstr "Otvoriť zvuk"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video in New Tab"
 msgstr "Otvoriť video na novej karte"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio in New Tab"
 msgstr "Otvoriť zvuk na novej karte"
 
-#: qml/WebView.qml:384
+#: qml/WebView.qml:385
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Video"
 msgstr "Uložiť video"
 
-#: qml/WebView.qml:390
+#: qml/WebView.qml:391
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Video Link"
 msgstr "Kopírovať odkaz na video"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image"
 msgstr "Otvoriť obrázok"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image in New Tab"
 msgstr "Otvoriť obrázok na novej karte"
 
-#: qml/WebView.qml:404
+#: qml/WebView.qml:405
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Image"
 msgstr "Uložiť obrázok"
 
-#: qml/WebView.qml:410
+#: qml/WebView.qml:411
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image"
 msgstr "Kopírovať obrázok"
 
-#: qml/WebView.qml:416
+#: qml/WebView.qml:417
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image Link"
 msgstr "Kopírovať odkaz na obrázok"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link"
 msgstr "Otvoriť odkaz"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link in New Window"
 msgstr "Otvoriť odkaz v novom okne"
 
-#: qml/WebView.qml:430
+#: qml/WebView.qml:431
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Link"
 msgstr "Uložiť odkaz"
 
-#: qml/WebView.qml:436
+#: qml/WebView.qml:437
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link"
 msgstr "Kopírovať odkaz"
 
-#: qml/WebView.qml:443
+#: qml/WebView.qml:444
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Kopírovať"
 
-#: qml/WebView.qml:449
+#: qml/WebView.qml:450
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Vystrihnúť"
 
-#: qml/WebView.qml:455
+#: qml/WebView.qml:456
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-25 01:05+0000\n"
 "PO-Revision-Date: 2026-02-28 09:01+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <kde-i18n-doc@kde.org>\n"
@@ -59,181 +59,181 @@ msgstr "Izvajalno okolje spletne aplikacije Plasma Bigscreen"
 msgid "© 2025 Plasma developers"
 msgstr "© 2025 Razvijalci Plasma"
 
-#: qml/WebView.qml:190
+#: qml/WebView.qml:191
 #, kde-format
 msgctxt "@info:status"
 msgid "Entered Full Screen mode"
 msgstr "Vklopljen celozaslonski način"
 
-#: qml/WebView.qml:191
+#: qml/WebView.qml:192
 #, kde-format
 msgctxt "@action:button"
 msgid "Exit Full Screen (Esc)"
 msgstr "Izhod iz celozaslonskega načina (Esc)"
 
-#: qml/WebView.qml:304
+#: qml/WebView.qml:305
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Play"
 msgstr "Predvajaj"
 
-#: qml/WebView.qml:305
+#: qml/WebView.qml:306
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pause"
 msgstr "Premor"
 
-#: qml/WebView.qml:312
+#: qml/WebView.qml:313
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmute"
 msgstr "Spet vklopi zvok"
 
-#: qml/WebView.qml:313
+#: qml/WebView.qml:314
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Mute"
 msgstr "Izklopi zvok"
 
-#: qml/WebView.qml:323
+#: qml/WebView.qml:324
 #, kde-format
 msgctxt "@label"
 msgid "Speed"
 msgstr "Hitrost"
 
-#: qml/WebView.qml:346
+#: qml/WebView.qml:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Loop"
 msgstr "Zanka"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Exit Fullscreen"
 msgstr "Izhod iz celozaslonskega načina"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Enter Fullscreen"
 msgstr "Vstopi v celozaslonski način"
 
-#: qml/WebView.qml:366
+#: qml/WebView.qml:367
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Controls"
 msgstr "Skrij kontrolnike"
 
-#: qml/WebView.qml:367
+#: qml/WebView.qml:368
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Controls"
 msgstr "Prikaži kontrolnike"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video"
 msgstr "Odpri video"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio"
 msgstr "Odpri zvok"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video in New Tab"
 msgstr "Odpri video v novem zavihku"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio in New Tab"
 msgstr "Odpri zvok v novem zavihku"
 
-#: qml/WebView.qml:384
+#: qml/WebView.qml:385
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Video"
 msgstr "Shrani video"
 
-#: qml/WebView.qml:390
+#: qml/WebView.qml:391
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Video Link"
 msgstr "Kopiraj povezavo do videa"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image"
 msgstr "Odpri sliko"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image in New Tab"
 msgstr "Odpri sliko v novem zavihku"
 
-#: qml/WebView.qml:404
+#: qml/WebView.qml:405
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Image"
 msgstr "Shrani sliko"
 
-#: qml/WebView.qml:410
+#: qml/WebView.qml:411
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image"
 msgstr "Kopiraj sliko"
 
-#: qml/WebView.qml:416
+#: qml/WebView.qml:417
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image Link"
 msgstr "Kopiraj povezavo do slike"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link"
 msgstr "Odpri povezavo"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link in New Window"
 msgstr "Odpri povezavo v novem oknu"
 
-#: qml/WebView.qml:430
+#: qml/WebView.qml:431
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Link"
 msgstr "Shrani povezavo"
 
-#: qml/WebView.qml:436
+#: qml/WebView.qml:437
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link"
 msgstr "Kopiraj povezavo"
 
-#: qml/WebView.qml:443
+#: qml/WebView.qml:444
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Kopiraj"
 
-#: qml/WebView.qml:449
+#: qml/WebView.qml:450
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Izreži"
 
-#: qml/WebView.qml:455
+#: qml/WebView.qml:456
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"

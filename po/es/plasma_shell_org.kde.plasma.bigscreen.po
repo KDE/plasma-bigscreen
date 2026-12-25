@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 04:13+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-10-25 00:38+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -32,7 +32,7 @@ msgstr "Tipo del fondo de pantalla:"
 msgid "Wallpaper"
 msgstr "Fondo de pantalla"
 
-#: contents/configuration/ContainmentConfiguration.qml:135
+#: contents/configuration/ContainmentConfiguration.qml:133
 msgid "Slideshow"
 msgstr "Presentación de diapositivas"
 
@@ -40,11 +40,11 @@ msgstr "Presentación de diapositivas"
 msgid "Unlocking failed"
 msgstr "Desbloqueo fallido"
 
-#: contents/lockscreen/PasswordDialog.qml:51
+#: contents/lockscreen/PasswordDialog.qml:52
 msgid "Password"
 msgstr "Contraseña"
 
-#: contents/lockscreen/PasswordDialog.qml:81
+#: contents/lockscreen/PasswordDialog.qml:82
 msgid "Unlock Screen"
 msgstr "Desbloquear pantalla"
 

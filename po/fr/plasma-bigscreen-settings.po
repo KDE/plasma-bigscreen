@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-28 00:47+0000\n"
+"POT-Creation-Date: 2026-12-25 01:05+0000\n"
 "PO-Revision-Date: 2026-08-29 20:49+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -49,17 +49,17 @@ msgstr "© 2025, l'équipe de développement de Plasma"
 msgid "Settings module to open"
 msgstr "Module de configuration à ouvrir"
 
-#: qml/ConfigWindowSidebar.qml:45
+#: qml/ConfigWindowSidebar.qml:46
 #, kde-format
 msgid "Settings"
 msgstr "Configuration"
 
-#: qml/ConfigWindowSidebar.qml:89
+#: qml/ConfigWindowSidebar.qml:90
 #, kde-format
 msgid "Open desktop settings?"
 msgstr "Ouvrir la configuration du bureau ?"
 
-#: qml/ConfigWindowSidebar.qml:94
+#: qml/ConfigWindowSidebar.qml:95
 #, kde-format
 msgid ""
 "The desktop settings application does not support key navigation, a mouse "

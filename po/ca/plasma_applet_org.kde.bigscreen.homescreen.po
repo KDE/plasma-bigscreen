@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:32+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-10-28 09:41+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -20,33 +20,33 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
+#: contents/ui/FavoritesManager.qml:21 contents/ui/indicators/Favorites.qml:17
 #, kde-format
 msgid "Edit Home Screen"
 msgstr "Edita la pantalla d'inici"
 
-#: contents/ui/FavoritesManager.qml:144
-#: contents/ui/launcher/LauncherHome.qml:189
+#: contents/ui/FavoritesManager.qml:145
+#: contents/ui/launcher/LauncherHome.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Preferides"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:323
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:317
 #, kde-format
 msgid "Launcher Sections"
 msgstr "Seccions del llançador"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:414
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:408
 #, kde-format
 msgid "Hidden Apps"
 msgstr "Aplicacions ocultes"
 
-#: contents/ui/FavoritesManager.qml:210
+#: contents/ui/FavoritesManager.qml:204
 #, kde-format
 msgid "Change Favorites Order"
 msgstr "Canvia l'ordre de les preferides"
 
-#: contents/ui/FavoritesManager.qml:220
+#: contents/ui/FavoritesManager.qml:214
 #, kde-format
 msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
@@ -55,46 +55,46 @@ msgstr ""
 "Per canviar l'ordre de les preferides manteniu premut el botó de selecció en "
 "una preferida a la pantalla d'inici i trieu Mou."
 
-#: contents/ui/FavoritesManager.qml:252
+#: contents/ui/FavoritesManager.qml:246
 #, kde-format
 msgid "Add Favorites"
 msgstr "Afegeix a les preferides"
 
-#: contents/ui/FavoritesManager.qml:292
+#: contents/ui/FavoritesManager.qml:286
 #, kde-format
 msgid "Remove Favorites"
 msgstr "Elimina de les preferides"
 
-#: contents/ui/FavoritesManager.qml:337
+#: contents/ui/FavoritesManager.qml:331
 #, kde-format
 msgid "Show Recent"
 msgstr "Mostra les recents"
 
-#: contents/ui/FavoritesManager.qml:338
+#: contents/ui/FavoritesManager.qml:332
 #, kde-format
 msgid "Recently launched applications appear in a row on the home screen"
 msgstr ""
 "Les aplicacions llançades recentment apareixen en una fila a la pantalla "
 "d'inici"
 
-#: contents/ui/FavoritesManager.qml:353
+#: contents/ui/FavoritesManager.qml:347
 #, kde-format
 msgid "Show Applications"
 msgstr "Mostra les aplicacions"
 
-#: contents/ui/FavoritesManager.qml:354
+#: contents/ui/FavoritesManager.qml:348
 #, kde-format
 msgid "Non-game applications appear in a row on the home screen"
 msgstr ""
 "Les aplicacions que no siguin jocs apareixen en una fila a la pantalla "
 "d'inici"
 
-#: contents/ui/FavoritesManager.qml:370
+#: contents/ui/FavoritesManager.qml:364
 #, kde-format
 msgid "Show Games"
 msgstr "Mostra els jocs"
 
-#: contents/ui/FavoritesManager.qml:371
+#: contents/ui/FavoritesManager.qml:365
 #, kde-format
 msgid "Applications in the Game category appear in a row on the home screen"
 msgstr ""
@@ -164,18 +164,18 @@ msgstr "Teclat en pantalla"
 msgid "Settings"
 msgstr "Configuració"
 
-#: contents/ui/homeoverlay/TaskDelegate.qml:122
+#: contents/ui/homeoverlay/TaskDelegate.qml:103
 #, kde-format
 msgid "Hold to close…"
 msgstr "Manteniu per a tancar…"
 
-#: contents/ui/homeoverlay/TasksView.qml:108
+#: contents/ui/homeoverlay/TasksView.qml:109
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "Aplicacions obertes"
 
-#: contents/ui/homeoverlay/TasksView.qml:159
+#: contents/ui/homeoverlay/TasksView.qml:160
 #, kde-format
 msgid "Close all apps"
 msgstr "Tanca totes les aplicacions"
@@ -225,88 +225,88 @@ msgstr "Configuració d'àudio"
 msgid "Internet Settings"
 msgstr "Configuració d'Internet"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:83
+#: contents/ui/launcher/AppOptionsDrawer.qml:75
 #, kde-format
 msgid "Added %1 to Favorites"
 msgstr "S'ha afegit %1 a les preferides"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:87
+#: contents/ui/launcher/AppOptionsDrawer.qml:79
 #, kde-format
 msgid "Removed %1 from Favorites"
 msgstr "S'ha eliminat %1 de les preferides"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:92
+#: contents/ui/launcher/AppOptionsDrawer.qml:84
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
 msgstr "%1 oculta. Torneu-la a mostrar des d'Edita la pantalla d'inici."
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:111
+#: contents/ui/launcher/AppOptionsDrawer.qml:103
 #, kde-format
 msgid "Move"
 msgstr "Mou"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:114
+#: contents/ui/launcher/AppOptionsDrawer.qml:106
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Elimina de les preferides"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:115
+#: contents/ui/launcher/AppOptionsDrawer.qml:107
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Afegeix a les preferides"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:116
+#: contents/ui/launcher/AppOptionsDrawer.qml:108
 #, kde-format
 msgid "Hide from Homescreen"
 msgstr "Oculta a la pantalla d'inici"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:131
-#: contents/ui/launcher/delegates/IconDelegate.qml:275
+#: contents/ui/launcher/AppOptionsDrawer.qml:117
+#: contents/ui/launcher/delegates/IconDelegate.qml:246
 #, kde-format
 msgid "Running"
 msgstr "En execució"
 
-#: contents/ui/launcher/LauncherHome.qml:227
+#: contents/ui/launcher/LauncherHome.qml:228
 #, kde-format
 msgid "Recent"
 msgstr "Recent"
 
-#: contents/ui/launcher/LauncherHome.qml:275
+#: contents/ui/launcher/LauncherHome.qml:276
 #, kde-format
 msgid "Applications"
 msgstr "Aplicacions"
 
-#: contents/ui/launcher/LauncherHome.qml:311
+#: contents/ui/launcher/LauncherHome.qml:312
 #, kde-format
 msgid "Games"
 msgstr "Jocs"
 
-#: contents/ui/main.qml:122
+#: contents/ui/main.qml:123
 #, kde-format
 msgid "Controller added: %1"
 msgstr "Controlador afegit: %1"
 
-#: contents/ui/main.qml:126
+#: contents/ui/main.qml:127
 #, kde-format
 msgid "Controller removed: %1"
 msgstr "Controlador eliminat: %1"
 
-#: contents/ui/main.qml:130
+#: contents/ui/main.qml:131
 #, kde-format
 msgid "Remote added: %1"
 msgstr "Remot afegit: %1"
 
-#: contents/ui/main.qml:134
+#: contents/ui/main.qml:135
 #, kde-format
 msgid "Remote removed: %1"
 msgstr "Remot eliminat: %1"
 
-#: contents/ui/main.qml:138
+#: contents/ui/main.qml:139
 #, kde-format
 msgid "System taking over controller input"
 msgstr "El sistema s'encarrega de l'entrada del controlador"
 
-#: contents/ui/main.qml:141
+#: contents/ui/main.qml:142
 #, kde-format
 msgid "Application taking over controller input"
 msgstr "L'aplicació s'encarrega de l'entrada del controlador"

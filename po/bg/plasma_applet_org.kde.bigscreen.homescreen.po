@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:32+0000\n"
+"POT-Creation-Date: 2026-12-24 01:08+0000\n"
 "PO-Revision-Date: 2026-10-28 16:59+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -19,33 +19,33 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 26.08.2\n"
 
-#: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
+#: contents/ui/FavoritesManager.qml:21 contents/ui/indicators/Favorites.qml:17
 #, kde-format
 msgid "Edit Home Screen"
 msgstr "Редактиране на началния екран"
 
-#: contents/ui/FavoritesManager.qml:144
-#: contents/ui/launcher/LauncherHome.qml:189
+#: contents/ui/FavoritesManager.qml:145
+#: contents/ui/launcher/LauncherHome.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Предпочитани"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:323
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:317
 #, kde-format
 msgid "Launcher Sections"
 msgstr "Секции на стартовото меню"
 
-#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:414
+#: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:408
 #, kde-format
 msgid "Hidden Apps"
 msgstr "Скрити приложения"
 
-#: contents/ui/FavoritesManager.qml:210
+#: contents/ui/FavoritesManager.qml:204
 #, kde-format
 msgid "Change Favorites Order"
 msgstr "Промяна на реда на Предпочитани"
 
-#: contents/ui/FavoritesManager.qml:220
+#: contents/ui/FavoritesManager.qml:214
 #, kde-format
 msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
@@ -54,46 +54,46 @@ msgstr ""
 "За промяна на реда на предпочитаните елементи, задръжте бутона за избор "
 "върху предпочитан елемент в началния екран и изберете Преместване."
 
-#: contents/ui/FavoritesManager.qml:252
+#: contents/ui/FavoritesManager.qml:246
 #, kde-format
 msgid "Add Favorites"
 msgstr "Добавяне в Предпочитани"
 
-#: contents/ui/FavoritesManager.qml:292
+#: contents/ui/FavoritesManager.qml:286
 #, kde-format
 msgid "Remove Favorites"
 msgstr "Премахване от Предпочитани"
 
-#: contents/ui/FavoritesManager.qml:337
+#: contents/ui/FavoritesManager.qml:331
 #, kde-format
 msgid "Show Recent"
 msgstr "Показване на Скорошни"
 
-#: contents/ui/FavoritesManager.qml:338
+#: contents/ui/FavoritesManager.qml:332
 #, kde-format
 msgid "Recently launched applications appear in a row on the home screen"
 msgstr ""
 "Наскоро стартираните приложения се се подреждат в хоризонтален ред на "
 "началния екран"
 
-#: contents/ui/FavoritesManager.qml:353
+#: contents/ui/FavoritesManager.qml:347
 #, kde-format
 msgid "Show Applications"
 msgstr "Показване на приложенията"
 
-#: contents/ui/FavoritesManager.qml:354
+#: contents/ui/FavoritesManager.qml:348
 #, kde-format
 msgid "Non-game applications appear in a row on the home screen"
 msgstr ""
 "Приложенията, които не са игри, се подреждат в хоризонтален ред на началния "
 "екран."
 
-#: contents/ui/FavoritesManager.qml:370
+#: contents/ui/FavoritesManager.qml:364
 #, kde-format
 msgid "Show Games"
 msgstr "Показване на игри"
 
-#: contents/ui/FavoritesManager.qml:371
+#: contents/ui/FavoritesManager.qml:365
 #, kde-format
 msgid "Applications in the Game category appear in a row on the home screen"
 msgstr ""
@@ -163,18 +163,18 @@ msgstr "Екранна клавиатура"
 msgid "Settings"
 msgstr "Настройки"
 
-#: contents/ui/homeoverlay/TaskDelegate.qml:122
+#: contents/ui/homeoverlay/TaskDelegate.qml:103
 #, kde-format
 msgid "Hold to close…"
 msgstr "Задръжте за затваряне…"
 
-#: contents/ui/homeoverlay/TasksView.qml:108
+#: contents/ui/homeoverlay/TasksView.qml:109
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
 msgstr "Отворени приложения"
 
-#: contents/ui/homeoverlay/TasksView.qml:159
+#: contents/ui/homeoverlay/TasksView.qml:160
 #, kde-format
 msgid "Close all apps"
 msgstr "Затваряне на всички приложения"
@@ -224,88 +224,88 @@ msgstr "Аудио настройки"
 msgid "Internet Settings"
 msgstr "Настройки за интернет"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:83
+#: contents/ui/launcher/AppOptionsDrawer.qml:75
 #, kde-format
 msgid "Added %1 to Favorites"
 msgstr "%1 е добавен в Предпочитани"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:87
+#: contents/ui/launcher/AppOptionsDrawer.qml:79
 #, kde-format
 msgid "Removed %1 from Favorites"
 msgstr "%1 е премахнат от Предпочитани"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:92
+#: contents/ui/launcher/AppOptionsDrawer.qml:84
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
 msgstr "%1 е скрит. Показване отново от Редактиране на началния екран."
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:111
+#: contents/ui/launcher/AppOptionsDrawer.qml:103
 #, kde-format
 msgid "Move"
 msgstr "Преместване"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:114
+#: contents/ui/launcher/AppOptionsDrawer.qml:106
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Премахване от Предпочитани"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:115
+#: contents/ui/launcher/AppOptionsDrawer.qml:107
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Добавяне в Предпочитани"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:116
+#: contents/ui/launcher/AppOptionsDrawer.qml:108
 #, kde-format
 msgid "Hide from Homescreen"
 msgstr "Скриване от началния екран"
 
-#: contents/ui/launcher/AppOptionsDrawer.qml:131
-#: contents/ui/launcher/delegates/IconDelegate.qml:275
+#: contents/ui/launcher/AppOptionsDrawer.qml:117
+#: contents/ui/launcher/delegates/IconDelegate.qml:246
 #, kde-format
 msgid "Running"
 msgstr "Изпълнява се"
 
-#: contents/ui/launcher/LauncherHome.qml:227
+#: contents/ui/launcher/LauncherHome.qml:228
 #, kde-format
 msgid "Recent"
 msgstr "Скорошни"
 
-#: contents/ui/launcher/LauncherHome.qml:275
+#: contents/ui/launcher/LauncherHome.qml:276
 #, kde-format
 msgid "Applications"
 msgstr "Приложения"
 
-#: contents/ui/launcher/LauncherHome.qml:311
+#: contents/ui/launcher/LauncherHome.qml:312
 #, kde-format
 msgid "Games"
 msgstr "Игри"
 
-#: contents/ui/main.qml:122
+#: contents/ui/main.qml:123
 #, kde-format
 msgid "Controller added: %1"
 msgstr "Добавен е контролер: %1"
 
-#: contents/ui/main.qml:126
+#: contents/ui/main.qml:127
 #, kde-format
 msgid "Controller removed: %1"
 msgstr "Премахнат е контролер: %1"
 
-#: contents/ui/main.qml:130
+#: contents/ui/main.qml:131
 #, kde-format
 msgid "Remote added: %1"
 msgstr "Добавено е дистанционно: %1"
 
-#: contents/ui/main.qml:134
+#: contents/ui/main.qml:135
 #, kde-format
 msgid "Remote removed: %1"
 msgstr "Премахнато е дистанционно: %1"
 
-#: contents/ui/main.qml:138
+#: contents/ui/main.qml:139
 #, kde-format
 msgid "System taking over controller input"
 msgstr "Системата поема управлението на контролера"
 
-#: contents/ui/main.qml:141
+#: contents/ui/main.qml:142
 #, kde-format
 msgid "Application taking over controller input"
 msgstr "Приложението поема управлението на контролера"

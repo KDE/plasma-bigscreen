@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-25 01:05+0000\n"
 "PO-Revision-Date: 2026-07-01 14:43+0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -59,181 +59,181 @@ msgstr "Plasma Bigscreen saityno programos dinaminė programa"
 msgid "© 2025 Plasma developers"
 msgstr "© 2025 Plasma plėtotojai"
 
-#: qml/WebView.qml:190
+#: qml/WebView.qml:191
 #, kde-format
 msgctxt "@info:status"
 msgid "Entered Full Screen mode"
 msgstr "Įjungta viso ekrano veiksena"
 
-#: qml/WebView.qml:191
+#: qml/WebView.qml:192
 #, kde-format
 msgctxt "@action:button"
 msgid "Exit Full Screen (Esc)"
 msgstr "Išjungti viso ekrano veikseną (Gr)"
 
-#: qml/WebView.qml:304
+#: qml/WebView.qml:305
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Play"
 msgstr "Atkurti"
 
-#: qml/WebView.qml:305
+#: qml/WebView.qml:306
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pause"
 msgstr "Pristabdyti"
 
-#: qml/WebView.qml:312
+#: qml/WebView.qml:313
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmute"
 msgstr "Įjungti garsą"
 
-#: qml/WebView.qml:313
+#: qml/WebView.qml:314
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Mute"
 msgstr "Nutildyti"
 
-#: qml/WebView.qml:323
+#: qml/WebView.qml:324
 #, kde-format
 msgctxt "@label"
 msgid "Speed"
 msgstr "Greitis"
 
-#: qml/WebView.qml:346
+#: qml/WebView.qml:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Loop"
 msgstr "Rodyti ciklu"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Exit Fullscreen"
 msgstr "Išjungti viso ekrano veikseną"
 
-#: qml/WebView.qml:353
+#: qml/WebView.qml:354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Enter Fullscreen"
 msgstr "Įjungti viso ekrano veikseną"
 
-#: qml/WebView.qml:366
+#: qml/WebView.qml:367
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Controls"
 msgstr "Slėpti valdiklius"
 
-#: qml/WebView.qml:367
+#: qml/WebView.qml:368
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Controls"
 msgstr "Rodyti valdiklius"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video"
 msgstr "Atverti vaizdo įrašą"
 
-#: qml/WebView.qml:375
+#: qml/WebView.qml:376
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio"
 msgstr "Atverti garso įrašą"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Video in New Tab"
 msgstr "Atverti vaizdo įrašą naujoje kortelėje"
 
-#: qml/WebView.qml:376
+#: qml/WebView.qml:377
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Audio in New Tab"
 msgstr "Atverti garso įrašą naujoje kortelėje"
 
-#: qml/WebView.qml:384
+#: qml/WebView.qml:385
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Video"
 msgstr "Įrašyti vaizdo įrašą"
 
-#: qml/WebView.qml:390
+#: qml/WebView.qml:391
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Video Link"
 msgstr "Kopijuoti vaizdo įrašo nuorodą"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image"
 msgstr "Atverti paveikslą"
 
-#: qml/WebView.qml:396
+#: qml/WebView.qml:397
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Image in New Tab"
 msgstr "Atverti paveikslą naujoje kortelėje"
 
-#: qml/WebView.qml:404
+#: qml/WebView.qml:405
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Image"
 msgstr "Įrašyti paveikslą"
 
-#: qml/WebView.qml:410
+#: qml/WebView.qml:411
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image"
 msgstr "Kopijuoti paveikslą"
 
-#: qml/WebView.qml:416
+#: qml/WebView.qml:417
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Image Link"
 msgstr "Kopijuoti paveikslo nuorodą"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link"
 msgstr "Atverti nuorodą"
 
-#: qml/WebView.qml:422
+#: qml/WebView.qml:423
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link in New Window"
 msgstr "Atverti nuorodą naujame lange"
 
-#: qml/WebView.qml:430
+#: qml/WebView.qml:431
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Link"
 msgstr "Įrašyti nuorodą"
 
-#: qml/WebView.qml:436
+#: qml/WebView.qml:437
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link"
 msgstr "Kopijuoti nuorodą"
 
-#: qml/WebView.qml:443
+#: qml/WebView.qml:444
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Kopijuoti"
 
-#: qml/WebView.qml:449
+#: qml/WebView.qml:450
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Iškirpti"
 
-#: qml/WebView.qml:455
+#: qml/WebView.qml:456
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
