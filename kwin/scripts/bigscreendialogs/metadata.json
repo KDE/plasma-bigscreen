@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "neal.haas@proton.me",
+                "Name": "Neal Haas"
+            }
+        ],
+        "Description": "Keeps a window that waits for an answer, such as a password prompt, in front of full-screen apps",
+        "EnabledByDefault": false,
+        "Id": "bigscreendialogs",
+        "License": "GPL-2.0-or-later",
+        "Name": "Bigscreen Dialogs"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

@@ -49,7 +49,8 @@ QMap<QString, QMap<QString, QVariant>> getKwinrcSettings(KSharedConfig::Ptr m_bi
              {
                  {"blurEnabled", false}, // disable blur plugin for performance
                  {"gamecontrollerEnabled", false}, // disable gamecontroller plugin to do our own handling
-                 {"hidecursorEnabled", true} // enable hidecursor plugin to hide cursor automatically (settings below)
+                 {"hidecursorEnabled", true}, // enable hidecursor plugin to hide cursor automatically (settings below)
+                 {"bigscreendialogsEnabled", true} // keep windows waiting for an answer in front (KWIN_SCRIPTS below)
              }},
             {"org.kde.kdecoration2",
              {
@@ -70,7 +71,7 @@ QMap<QString, QMap<QString, QVariant>> getKwinrcSettings(KSharedConfig::Ptr m_bi
 // Have a separate list here because we need to trigger DBus calls to load/unload each effect/script.
 // Make sure that the effect/script is added to the kwinrc "Plugins" section above!
 const QList<QString> KWIN_EFFECTS = {};
-const QList<QString> KWIN_SCRIPTS = {};
+const QList<QString> KWIN_SCRIPTS = {"bigscreendialogs"};
 
 // plasma-mobile/ksmserver
 const QMap<QString, QMap<QString, QVariant>> KSMSERVER_SETTINGS = {{"General", {{"loginMode", "emptySession"}}}};
