@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-bigscreen package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 01:08+0000\n"
-"PO-Revision-Date: 2024-10-30 13:04+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,19 +17,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:49
 msgid "Layout cannot be changed while widgets are locked"
-msgstr "Izkārtojumu nevar mainīt, kad logdaļas ir slēgtas"
+msgstr "Izkārtojumu nevar mainīt, kamēr logrīki ir slēgti"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:60
 msgid "Wallpaper Type:"
-msgstr "Tapetes tips:"
+msgstr "Fona attēla tips:"
 
 #: contents/configuration/ContainmentConfiguration.qml:41
 msgid "Wallpaper"
-msgstr "Tapete"
+msgstr "Fona attēls"
 
 #: contents/configuration/ContainmentConfiguration.qml:133
 msgid "Slideshow"
@@ -36,7 +37,7 @@ msgstr "Slīdrāde"
 
 #: contents/lockscreen/LockScreen.qml:53
 msgid "Unlocking failed"
-msgstr ""
+msgstr "Atslēgšana neizdevās"
 
 #: contents/lockscreen/PasswordDialog.qml:52
 msgid "Password"
@@ -49,37 +50,37 @@ msgstr "Atslēgt ekrānu"
 #: contents/logout/Logout.qml:152
 msgid "Installing software updates and restarting in 1 second"
 msgid_plural "Installing software updates and restarting in %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Instalē programmatūras atjauninājumus un pārstartē pēc %1 sekundes"
+msgstr[1] "Instalē programmatūras atjauninājumus un pārstartē pēc %1 sekundēm"
+msgstr[2] "Instalē programmatūras atjauninājumus un pārstartē pēc %1 sekundēm"
 
 #: contents/logout/Logout.qml:153
 msgid "Restarting in 1 second"
 msgid_plural "Restarting in %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Pārstartēšana pēc %1 sekundes"
+msgstr[1] "Pārstartēšana pēc %1 sekundēm"
+msgstr[2] "Pārstartēšana pēc %1 sekundēm"
 
 #: contents/logout/Logout.qml:155
 msgid "Logging out in 1 second"
 msgid_plural "Logging out in %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Izrakstīšanās pēc %1 sekundes"
+msgstr[1] "Izrakstīšanās pēc %1 sekundēm"
+msgstr[2] "Izrakstīšanās pēc %1 sekundēm"
 
 #: contents/logout/Logout.qml:158
 msgid "Installing software updates and shutting down in 1 second"
 msgid_plural "Installing software updates and shutting down in %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Instalē programmatūras atjauninājumus un izslēdz pēc %1 sekundes"
+msgstr[1] "Instalē programmatūras atjauninājumus un izslēdz pēc %1 sekundēm"
+msgstr[2] "Instalē programmatūras atjauninājumus un izslēdz pēc %1 sekundēm"
 
 #: contents/logout/Logout.qml:159
 msgid "Shutting down in 1 second"
 msgid_plural "Shutting down in %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Izslēgšana pēc %1 sekundes"
+msgstr[1] "Izslēgšana pēc %1 sekundēm"
+msgstr[2] "Izslēgšana pēc %1 sekundēm"
 
 #: contents/logout/Logout.qml:174
 msgid ""
@@ -89,78 +90,86 @@ msgid_plural ""
 "%1 other users are currently logged in. If the computer is shut down or "
 "restarted, those users may lose work."
 msgstr[0] ""
+"Šobrīd ir pierakstījies %1 cits lietotājs. Ja dators tiks izslēgts vai "
+"pārstartēts, šis lietotājs var zaudēt nesaglabāto darbu."
 msgstr[1] ""
+"Šobrīd ir pierakstījušies %1 citi lietotāji. Ja dators tiks izslēgts vai "
+"pārstartēts, šie lietotāji var zaudēt nesaglabāto darbu."
 msgstr[2] ""
+"Šobrīd ir pierakstījušies %1 citu lietotāju. Ja dators tiks izslēgts vai "
+"pārstartēts, šie lietotāji var zaudēt nesaglabāto darbu."
 
 #: contents/logout/Logout.qml:191
 msgid "When restarted, the computer will enter UEFI firmware settings."
 msgstr ""
+"Pēc pārstartēšanas dators atvērs UEFI aparātprogrammatūras iestatījumus."
 
 #: contents/logout/Logout.qml:193
 msgid "When restarted, the computer will enter the firmware setup screen."
 msgstr ""
+"Pēc pārstartēšanas dators atvērs aparātprogrammatūras iestatīšanas ekrānu."
 
 #: contents/logout/Logout.qml:208
 msgid "When restarted, the computer will enter the boot loader menu."
-msgstr ""
+msgstr "Pēc pārstartēšanas dators atvērs sāknētāja izvēlni."
 
 #: contents/logout/Logout.qml:221
 msgctxt "%1 is a boot loader entry"
 msgid "When restarted, the computer will switch to %1."
-msgstr ""
+msgstr "Pēc pārstartēšanas dators pārslēgsies uz „%1“."
 
 #: contents/logout/Logout.qml:243
 msgctxt "Suspend to RAM"
 msgid "Slee&p"
-msgstr ""
+msgstr "Ie&snaudināt"
 
 #: contents/logout/Logout.qml:244
 msgctxt "Suspend to RAM"
 msgid "Slee&p Now"
-msgstr ""
+msgstr "Ie&snaudināt tagad"
 
 #: contents/logout/Logout.qml:253
 msgid "&Hibernate"
-msgstr ""
+msgstr "&Hibernēt"
 
 #: contents/logout/Logout.qml:254
 msgid "&Hibernate Now"
-msgstr ""
+msgstr "&Hibernēt tagad"
 
 #: contents/logout/Logout.qml:265
 msgctxt "@action:button Keep short"
 msgid "Install Updates and Restart"
-msgstr ""
+msgstr "Instalēt atjauninājumus un pārstartēt"
 
 #: contents/logout/Logout.qml:267 contents/logout/Logout.qml:286
 msgid "&Restart"
-msgstr ""
+msgstr "&Pārstartēt"
 
 #: contents/logout/Logout.qml:268 contents/logout/Logout.qml:287
 msgid "&Restart Now"
-msgstr ""
+msgstr "&Pārstartēt tagad"
 
 #: contents/logout/Logout.qml:300
 msgctxt "@action:button Keep short"
 msgid "Install Updates and Shut Down"
-msgstr ""
+msgstr "Instalēt atjauninājumus un izslēgt"
 
 #: contents/logout/Logout.qml:302 contents/logout/Logout.qml:321
 msgid "&Shut Down"
-msgstr ""
+msgstr "&Izslēgt"
 
 #: contents/logout/Logout.qml:303 contents/logout/Logout.qml:322
 msgid "&Shut Down Now"
-msgstr ""
+msgstr "&Izslēgt tagad"
 
 #: contents/logout/Logout.qml:334
 msgid "&Log Out"
-msgstr ""
+msgstr "Iz&rakstīties"
 
 #: contents/logout/Logout.qml:335
 msgid "&Log Out Now"
-msgstr ""
+msgstr "Iz&rakstīties tagad"
 
 #: contents/logout/Logout.qml:345
 msgid "&Cancel"
-msgstr ""
+msgstr "&Atcelt"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 01:08+0000\n"
+"POT-Creation-Date: 2026-12-28 01:07+0000\n"
 "PO-Revision-Date: 2025-06-28 20:10+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -17,24 +17,32 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.1\n"
 
-#: CameraHomePage.qml:15
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: CameraHomePage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Select Media Device"
 msgstr "Välj medieenhet"
 
-#: CameraHomePage.qml:55
+#: CameraHomePage.qml:49
 #, kde-format
 msgid "No video devices found"
 msgstr "Inga videoenheter hittades"
 
-#: CameraHomePage.qml:60
-#, kde-format
-msgid "Plasma Bigscreen UVC Viewer"
-msgstr "Plasma storbildsskärm UVC-visning"
-
-#: Main.qml:17
+#: main.cpp:26 Main.qml:17
 #, kde-format
 msgctxt "@title:window"
 msgid "Bigscreen UVC Viewer"
 msgstr "Storbildsskärm UVC-visning"
+
+#~ msgid "Plasma Bigscreen UVC Viewer"
+#~ msgstr "Plasma storbildsskärm UVC-visning"

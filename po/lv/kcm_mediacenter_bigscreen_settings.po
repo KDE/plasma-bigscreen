@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-bigscreen package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 01:08+0000\n"
-"PO-Revision-Date: 2026-03-03 10:57+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -31,7 +32,7 @@ msgstr "toms.trasuns@posteo.net"
 #: ui/ColorSchemeSidebar.qml:23 ui/main.qml:85
 #, kde-format
 msgid "Color scheme"
-msgstr ""
+msgstr "Krāsu shēma"
 
 #: ui/DatePicker.qml:38
 #, kde-format
@@ -97,7 +98,7 @@ msgstr "%1, %2"
 #: ui/main.qml:23 ui/main.qml:95
 #, kde-format
 msgid "System"
-msgstr "SIstēma"
+msgstr "Sistēma"
 
 #: ui/main.qml:46
 #, kde-format
@@ -107,39 +108,39 @@ msgstr "Mājas ekrāna izskats"
 #: ui/main.qml:58
 #, kde-format
 msgid "Colored tiles"
-msgstr "Krāsainas flīzes"
+msgstr "Krāsaini lauciņi"
 
 #: ui/main.qml:59
 #, kde-format
 msgid "Tile backgrounds will be colored based on the app's icon"
-msgstr "Flīzes fons tiks iekrāsots, ievērojot programmas ikonu"
+msgstr "Lauciņu fons tiks iekrāsots atbilstoši lietotnes ikonai"
 
 #: ui/main.qml:71
 #, kde-format
 msgid "Wallpaper blur"
-msgstr "Darbvirsmas tapetes izpludināšana"
+msgstr "Fona attēla izpludināšana"
 
 #: ui/main.qml:72
 #, kde-format
 msgid "Apply a blur effect to the wallpaper on the homescreen"
-msgstr "Māju ekrāna tapetei pielietot izpludināšanas efektu"
+msgstr "Mājas ekrāna fona attēlam lietot izpludināšanas efektu"
 
 #: ui/main.qml:86
-#, fuzzy, kde-format
-#| msgid "Set the system theme"
+#, kde-format
 msgid "Set the system colors"
-msgstr "Iestatīt sistēmas motīvu"
+msgstr "Iestatīt sistēmas krāsas"
 
 #: ui/main.qml:106
 #, kde-format
 msgid "Window decorations"
-msgstr ""
+msgstr "Logu noformējums"
 
 #: ui/main.qml:107
 #, kde-format
 msgid ""
 "Have a window frame (minimize, maximize, close), for apps that request it"
 msgstr ""
+"Rādīt loga rāmi (minimizēt, maksimizēt, aizvērt) lietotnēm, kas to pieprasa"
 
 #: ui/main.qml:116
 #, kde-format
@@ -149,33 +150,32 @@ msgstr "Navigācijas skaņas"
 #: ui/main.qml:117
 #, kde-format
 msgid "Play a sound when the selected item changes in system apps"
-msgstr ""
+msgstr "Atskaņot skaņu, kad sistēmas lietotnēs mainās atlasītais vienums"
 
 #: ui/main.qml:127
 #, kde-format
 msgid "Off"
-msgstr ""
+msgstr "Izslēgta"
 
 #: ui/main.qml:128
 #, kde-format
 msgid "Weak"
-msgstr ""
+msgstr "Vāja"
 
 #: ui/main.qml:129
 #, kde-format
 msgid "Medium"
-msgstr ""
+msgstr "Vidēja"
 
 #: ui/main.qml:130
 #, kde-format
 msgid "Strong"
-msgstr ""
+msgstr "Stipra"
 
 #: ui/main.qml:133
-#, fuzzy, kde-format
-#| msgid "Navigation sounds"
+#, kde-format
 msgid "Navigation rumble"
-msgstr "Navigācijas skaņas"
+msgstr "Navigācijas vibrācija"
 
 #: ui/main.qml:164
 #, kde-format
@@ -185,7 +185,7 @@ msgstr "Iesnaudināšanas nomākšana"
 #: ui/main.qml:165
 #, kde-format
 msgid "Prevent the system from automatically sleeping"
-msgstr ""
+msgstr "Neļaut sistēmai automātiski iemigt"
 
 #: ui/main.qml:174
 #, kde-format
@@ -193,7 +193,7 @@ msgctxt ""
 "Clicking links will show a popup that allows sending the link to another "
 "device via KDE Connect or a QR code"
 msgid "Enable Link Redirector"
-msgstr ""
+msgstr "Ieslēgt saišu novirzītāju"
 
 #: ui/main.qml:175
 #, kde-format
@@ -201,17 +201,19 @@ msgid ""
 "Clicking links will show a popup that allows sending the link to another "
 "device via KDE Connect or a QR code"
 msgstr ""
+"Noklikšķinot uz saitēm, tiks parādīts uznirstošais logs, kas ļauj nosūtīt "
+"saiti uz citu ierīci ar KDE Connect vai QR kodu"
 
 #: ui/main.qml:183
 #, kde-format
 msgid "Default web browser"
-msgstr ""
+msgstr "Noklusējuma tīmekļa pārlūks"
 
 #: ui/main.qml:184
 #, kde-format
 msgctxt "When no default web browser is set"
 msgid "Not set"
-msgstr ""
+msgstr "Nav iestatīts"
 
 #: ui/main.qml:199
 #, kde-format
@@ -224,10 +226,9 @@ msgid "Shortcuts"
 msgstr "Saīsnes"
 
 #: ui/main.qml:218
-#, fuzzy, kde-format
-#| msgid "Open homescreen shortcut"
+#, kde-format
 msgid "Open home overlay shortcut"
-msgstr "Atvērt mājas ekrāna saīsni"
+msgstr "Atvērt mājas pārklājuma saīsni"
 
 #: ui/main.qml:238
 #, kde-format
@@ -235,10 +236,9 @@ msgid "Open homescreen shortcut"
 msgstr "Atvērt mājas ekrāna saīsni"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Open tasks shortcut"
+#, kde-format
 msgid "Open search shortcut"
-msgstr "Atvērt uzdevumu saīsni"
+msgstr "Atvērt meklēšanas saīsni"
 
 #: ui/main.qml:278
 #, kde-format

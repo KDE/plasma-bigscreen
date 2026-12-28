@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 01:08+0000\n"
+"POT-Creation-Date: 2026-12-28 01:07+0000\n"
 "PO-Revision-Date: 2025-06-22 11:40+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -17,28 +17,36 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.2\n"
 
-#: CameraHomePage.qml:15
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: CameraHomePage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Select Media Device"
 msgstr "Seleccione un dispositivo multimedia"
 
-#: CameraHomePage.qml:55
+#: CameraHomePage.qml:49
 #, fuzzy, kde-format
 #| msgid "No cameras found"
 msgid "No video devices found"
 msgstr "Non se atoparon cámaras"
 
-#: CameraHomePage.qml:60
-#, kde-format
-msgid "Plasma Bigscreen UVC Viewer"
-msgstr "Visor de UVC de Plasma Bigscreen"
-
-#: Main.qml:17
+#: main.cpp:26 Main.qml:17
 #, kde-format
 msgctxt "@title:window"
 msgid "Bigscreen UVC Viewer"
 msgstr "Visor de UVC de Bigscreen"
+
+#~ msgid "Plasma Bigscreen UVC Viewer"
+#~ msgstr "Visor de UVC de Plasma Bigscreen"
 
 #~ msgctxt "@title"
 #~ msgid "Available Video Inputs"

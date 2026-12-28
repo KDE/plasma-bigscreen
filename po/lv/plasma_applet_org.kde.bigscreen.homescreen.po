@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-bigscreen package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 01:08+0000\n"
-"PO-Revision-Date: 2026-03-03 10:59+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,13 +17,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: contents/ui/FavoritesManager.qml:21 contents/ui/indicators/Favorites.qml:17
-#, fuzzy, kde-format
-#| msgid "Exit Bigscreen"
+#, kde-format
 msgid "Edit Home Screen"
-msgstr "Iziet no lielā ekrāna"
+msgstr "Rediģēt mājas ekrānu"
 
 #: contents/ui/FavoritesManager.qml:145
 #: contents/ui/launcher/LauncherHome.qml:190
@@ -33,20 +33,17 @@ msgstr "Izlase"
 #: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:317
 #, kde-format
 msgid "Launcher Sections"
-msgstr ""
+msgstr "Palaidēja sadaļas"
 
 #: contents/ui/FavoritesManager.qml:145 contents/ui/FavoritesManager.qml:408
-#, fuzzy, kde-format
-#| msgctxt "As in: These apps are currently opened"
-#| msgid "Open Apps"
+#, kde-format
 msgid "Hidden Apps"
-msgstr "Atvērt lietotnes"
+msgstr "Paslēptās lietotnes"
 
 #: contents/ui/FavoritesManager.qml:204
-#, fuzzy, kde-format
-#| msgid "Manage Favorites"
+#, kde-format
 msgid "Change Favorites Order"
-msgstr "Pārvaldīt iecienītos"
+msgstr "Mainīt izlases secību"
 
 #: contents/ui/FavoritesManager.qml:214
 #, kde-format
@@ -54,6 +51,8 @@ msgid ""
 "To change the order of the favorites, hold the select button on a favorite "
 "on the home screen and choose Move."
 msgstr ""
+"Lai mainītu izlases secību, mājas ekrānā turiet atlases pogu uz izlases "
+"vienuma un izvēlieties „Pārvietot“."
 
 #: contents/ui/FavoritesManager.qml:246
 #, kde-format
@@ -63,60 +62,57 @@ msgstr "Pievienot izlasei"
 #: contents/ui/FavoritesManager.qml:286
 #, kde-format
 msgid "Remove Favorites"
-msgstr "Izņemt no izlases"
+msgstr "Noņemt no izlases"
 
 #: contents/ui/FavoritesManager.qml:331
-#, fuzzy, kde-format
-#| msgid "Recent"
+#, kde-format
 msgid "Show Recent"
-msgstr "Nesenie"
+msgstr "Rādīt nesenās"
 
 #: contents/ui/FavoritesManager.qml:332
 #, kde-format
 msgid "Recently launched applications appear in a row on the home screen"
-msgstr ""
+msgstr "Nesen palaistās lietotnes tiek rādītas rindā mājas ekrānā"
 
 #: contents/ui/FavoritesManager.qml:347
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgid "Show Applications"
-msgstr "Lietotnes"
+msgstr "Rādīt lietotnes"
 
 #: contents/ui/FavoritesManager.qml:348
 #, kde-format
 msgid "Non-game applications appear in a row on the home screen"
-msgstr ""
+msgstr "Lietotnes, kas nav spēles, tiek rādītas rindā mājas ekrānā"
 
 #: contents/ui/FavoritesManager.qml:364
-#, fuzzy, kde-format
-#| msgid "Games"
+#, kde-format
 msgid "Show Games"
-msgstr "Spēles"
+msgstr "Rādīt spēles"
 
 #: contents/ui/FavoritesManager.qml:365
 #, kde-format
 msgid "Applications in the Game category appear in a row on the home screen"
-msgstr ""
+msgstr "Kategorijas „Spēles“ lietotnes tiek rādītas rindā mājas ekrānā"
 
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:36
 #, kde-format
 msgid "Screenshot"
-msgstr ""
+msgstr "Ekrānattēls"
 
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:50
 #, kde-format
 msgid "Audio"
-msgstr ""
+msgstr "Skaņa"
 
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:78
 #, kde-format
 msgid "Wi-Fi"
-msgstr ""
+msgstr "Wi-Fi"
 
 #: contents/ui/homeoverlay/ColumnActionsRow.qml:93
 #, kde-format
 msgid "Shutdown"
-msgstr ""
+msgstr "Izslēgt"
 
 #: contents/ui/homeoverlay/MainColumn.qml:165
 #, kde-format
@@ -138,7 +134,7 @@ msgstr "Uzdevumi"
 #: contents/ui/homeoverlay/MainColumn.qml:219
 #, kde-format
 msgid "Controller"
-msgstr "Kontrolieris"
+msgstr "Kontrolleris"
 
 #: contents/ui/homeoverlay/MainColumn.qml:220
 #, kde-format
@@ -170,7 +166,7 @@ msgstr "Paturiet, lai aizvērtu…"
 #, kde-format
 msgctxt "As in: These apps are currently opened"
 msgid "Open Apps"
-msgstr "Atvērt lietotnes"
+msgstr "Atvērtās lietotnes"
 
 #: contents/ui/homeoverlay/TasksView.qml:160
 #, kde-format
@@ -185,12 +181,12 @@ msgstr "Baterija: %1 %"
 #: contents/ui/indicators/GridView.qml:14
 #, kde-format
 msgid "Show app grid"
-msgstr ""
+msgstr "Rādīt lietotņu režģi"
 
 #: contents/ui/indicators/GridView.qml:14
 #, kde-format
 msgid "Hide app grid"
-msgstr ""
+msgstr "Paslēpt lietotņu režģi"
 
 #: contents/ui/indicators/KdeConnect.qml:20
 #, kde-format
@@ -198,10 +194,9 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #: contents/ui/indicators/PairWindow.qml:40
-#, fuzzy, kde-format
-#| msgid "Pairing Request From %1"
+#, kde-format
 msgid "Accept Pairing Request From %1?"
-msgstr "Sapārošanas pieprasījums no „%1“"
+msgstr "Vai pieņemt sapārošanas pieprasījumu no „%1“?"
 
 #: contents/ui/indicators/Shutdown.qml:15
 #, kde-format
@@ -224,50 +219,46 @@ msgid "Internet Settings"
 msgstr "Interneta iestatījumi"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:75
-#, fuzzy, kde-format
-#| msgid "Add Favorites"
+#, kde-format
 msgid "Added %1 to Favorites"
-msgstr "Pievienot izlasei"
+msgstr "„%1“ pievienota izlasei"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:79
-#, fuzzy, kde-format
-#| msgid "Remove Favorites"
+#, kde-format
 msgid "Removed %1 from Favorites"
-msgstr "Izņemt no izlases"
+msgstr "„%1“ noņemta no izlases"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:84
 #, kde-format
 msgid "%1 hidden. Show it again from Edit Home Screen."
 msgstr ""
+"„%1“ paslēpta. To var atkal parādīt, izmantojot „Rediģēt mājas ekrānu“."
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:103
 #, kde-format
 msgid "Move"
-msgstr ""
+msgstr "Pārvietot"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:106
-#, fuzzy, kde-format
-#| msgid "Remove Favorites"
+#, kde-format
 msgid "Remove from Favorites"
-msgstr "Izņemt no izlases"
+msgstr "Noņemt no izlases"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:107
-#, fuzzy, kde-format
-#| msgid "Add Favorites"
+#, kde-format
 msgid "Add to Favorites"
 msgstr "Pievienot izlasei"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:108
-#, fuzzy, kde-format
-#| msgid "Exit Bigscreen"
+#, kde-format
 msgid "Hide from Homescreen"
-msgstr "Iziet no lielā ekrāna"
+msgstr "Paslēpt no mājas ekrāna"
 
 #: contents/ui/launcher/AppOptionsDrawer.qml:117
 #: contents/ui/launcher/delegates/IconDelegate.qml:246
 #, kde-format
 msgid "Running"
-msgstr ""
+msgstr "Darbojas"
 
 #: contents/ui/launcher/LauncherHome.qml:228
 #, kde-format
@@ -287,12 +278,12 @@ msgstr "Spēles"
 #: contents/ui/main.qml:123
 #, kde-format
 msgid "Controller added: %1"
-msgstr "Pievienots kontrolieris: %1"
+msgstr "Pievienots kontrolleris: %1"
 
 #: contents/ui/main.qml:127
 #, kde-format
 msgid "Controller removed: %1"
-msgstr "Noņemts kontrolieris: %1"
+msgstr "Noņemts kontrolleris: %1"
 
 #: contents/ui/main.qml:131
 #, kde-format
@@ -307,12 +298,12 @@ msgstr "Noņemta tālvadības pults: %1"
 #: contents/ui/main.qml:139
 #, kde-format
 msgid "System taking over controller input"
-msgstr "Sistēma pārņem kontroliera ievadi"
+msgstr "Sistēma pārņem kontrollera ievadi"
 
 #: contents/ui/main.qml:142
 #, kde-format
 msgid "Application taking over controller input"
-msgstr "Lietotne pārņem kontroliera ievadi"
+msgstr "Lietotne pārņem kontrollera ievadi"
 
 #: contents/ui/PowerManagementItem.qml:37
 #, kde-format

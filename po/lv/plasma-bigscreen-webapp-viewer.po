@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-bigscreen package.
 #
 # SPDX-FileCopyrightText: 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:05+0000\n"
-"PO-Revision-Date: 2026-03-03 11:14+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -51,7 +52,7 @@ msgstr "Tīmekļa vietnes skats"
 #: main.cpp:76
 #, kde-format
 msgid "Plasma Bigscreen Webapp runtime"
-msgstr "„Plasma Bigscreen“ Tīmekļa vietnes lietotnes izpildlaiks"
+msgstr "„Plasma Bigscreen“ tīmekļa lietotņu izpildlaiks"
 
 #: main.cpp:78
 #, kde-format
@@ -62,7 +63,7 @@ msgstr "© 2025 „Plasma“ izstrādātāji"
 #, kde-format
 msgctxt "@info:status"
 msgid "Entered Full Screen mode"
-msgstr "Iegāja pilnekrāna režīmā"
+msgstr "Ieslēgts pilnekrāna režīms"
 
 #: qml/WebView.qml:192
 #, kde-format
@@ -86,7 +87,7 @@ msgstr "Pauzēt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmute"
-msgstr "Noņemt klusumu"
+msgstr "Ieslēgt skaņu"
 
 #: qml/WebView.qml:314
 #, kde-format

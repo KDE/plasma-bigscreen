@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 01:08+0000\n"
+"POT-Creation-Date: 2026-12-28 01:07+0000\n"
 "PO-Revision-Date: 2026-11-14 19:40+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -17,24 +17,32 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: CameraHomePage.qml:15
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: CameraHomePage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Select Media Device"
 msgstr "Izbor medijskog uređaja"
 
-#: CameraHomePage.qml:55
+#: CameraHomePage.qml:49
 #, kde-format
 msgid "No video devices found"
 msgstr "Nije nađen nijedan video uređaj"
 
-#: CameraHomePage.qml:60
-#, kde-format
-msgid "Plasma Bigscreen UVC Viewer"
-msgstr "UVC prikazivač Plasme za veliki ekran"
-
-#: Main.qml:17
+#: main.cpp:26 Main.qml:17
 #, kde-format
 msgctxt "@title:window"
 msgid "Bigscreen UVC Viewer"
 msgstr "UVC prikazivač za veliki ekran"
+
+#~ msgid "Plasma Bigscreen UVC Viewer"
+#~ msgstr "UVC prikazivač Plasme za veliki ekran"

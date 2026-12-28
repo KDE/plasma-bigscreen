@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-bigscreen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 01:08+0000\n"
+"POT-Creation-Date: 2026-12-28 01:07+0000\n"
 "PO-Revision-Date: 2025-10-12 12:54+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17,24 +17,32 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 24.12.3\n"
 
-#: CameraHomePage.qml:15
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: CameraHomePage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Select Media Device"
 msgstr "미디어 장치 선택"
 
-#: CameraHomePage.qml:55
+#: CameraHomePage.qml:49
 #, kde-format
 msgid "No video devices found"
 msgstr "비디오 장치를 찾을 수 없음"
 
-#: CameraHomePage.qml:60
-#, kde-format
-msgid "Plasma Bigscreen UVC Viewer"
-msgstr "Plasma 큰 화면 UVC 뷰어"
-
-#: Main.qml:17
+#: main.cpp:26 Main.qml:17
 #, kde-format
 msgctxt "@title:window"
 msgid "Bigscreen UVC Viewer"
 msgstr "큰 화면 UVC 뷰어"
+
+#~ msgid "Plasma Bigscreen UVC Viewer"
+#~ msgstr "Plasma 큰 화면 UVC 뷰어"
