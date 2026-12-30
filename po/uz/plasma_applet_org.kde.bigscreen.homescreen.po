@@ -114,7 +114,7 @@ msgstr "Öçiriş"
 #: contents/ui/homeoverlay/MainColumn.qml:165
 #, kde-format
 msgid "Home"
-msgstr "Home"
+msgstr "Boş ekran"
 
 #: contents/ui/homeoverlay/MainColumn.qml:179
 #: contents/ui/indicators/Search.qml:16

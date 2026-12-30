@@ -56,7 +56,7 @@ msgstr "Sana va vaqt sozlamalarini sozlaş"
 #: ui/DeviceTimeSettingsSidebar.qml:54
 #, kde-format
 msgid "Timezone"
-msgstr "Vaqt zonasi:"
+msgstr "Vaqt zonasi"
 
 #: ui/DeviceTimeSettingsSidebar.qml:66
 #, kde-format
@@ -253,7 +253,7 @@ msgstr "Vazifalarni oçiş yorliği"
 #: ui/ShortcutsPickerSidebar.qml:38
 #, kde-format
 msgid "Shortcut currently set to"
-msgstr "Joriy örnatilgan tugmalar birikmasi:"
+msgstr "Joriy örnatilgan tugmalar birikmasi"
 
 #: ui/ShortcutsPickerSidebar.qml:45
 #, kde-format

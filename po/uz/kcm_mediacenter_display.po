@@ -51,7 +51,7 @@ msgstr "Yoqilgan"
 #: ui/main.qml:97
 #, kde-format
 msgid "Screen mode (Resolution & Refresh Rate)"
-msgstr "Ekran rejimi (Ruxsat va Yangilaniş çastotasi)"
+msgstr "Ekran rejimi (Ölçam va yangilaniş çastotasi)"
 
 #: ui/main.qml:137 ui/ScaleDialog.qml:21
 #, kde-format

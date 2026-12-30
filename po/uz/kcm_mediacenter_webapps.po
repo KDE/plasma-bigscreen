@@ -59,7 +59,7 @@ msgstr "Foydalanuvçi agenti (standart uçun böş)"
 #: ui/WebAppInfoSidebar.qml:66
 #, kde-format
 msgid "User Agent"
-msgstr "Foydalanuvçi: "
+msgstr "Foydalanuvçi agenti"
 
 #: ui/WebAppInfoSidebar.qml:67
 #, kde-format

@@ -128,11 +128,11 @@ msgstr "Hozir kutiş &rejimiga ötiş"
 
 #: contents/logout/Logout.qml:253
 msgid "&Hibernate"
-msgstr "&Gipernatsiya"
+msgstr "&Gibernatsiya"
 
 #: contents/logout/Logout.qml:254
 msgid "&Hibernate Now"
-msgstr "Hozir &gipernatsiyaga ötiş"
+msgstr "Hozir &gibernatsiyaga ötiş"
 
 #: contents/logout/Logout.qml:265
 msgctxt "@action:button Keep short"
