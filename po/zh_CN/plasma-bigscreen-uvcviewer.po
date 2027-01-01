@@ -44,6 +44,3 @@ msgstr "没有找到视频设备"
 msgctxt "@title:window"
 msgid "Bigscreen UVC Viewer"
 msgstr "大屏幕 UVC 查看器"
-
-#~ msgid "Plasma Bigscreen UVC Viewer"
-#~ msgstr "Plasma 大屏幕 UVC 查看器"
