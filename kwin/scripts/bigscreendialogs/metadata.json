@@ -4,14 +4,43 @@
         "Authors": [
             {
                 "Email": "neal.haas@proton.me",
-                "Name": "Neal Haas"
+                "Name": "Neal Haas",
+                "Name[bg]": "Neal Haas",
+                "Name[ca]": "Neal Haas",
+                "Name[cs]": "Neal Haas",
+                "Name[he]": "ניל האס",
+                "Name[nl]": "Neal Haas",
+                "Name[pt_BR]": "Neal Haas",
+                "Name[ru]": "Neal Haas",
+                "Name[tr]": "Neal Haas",
+                "Name[uk]": "Neal Haas"
             }
         ],
         "Description": "Keeps a window that waits for an answer, such as a password prompt, in front of full-screen apps",
+        "Description[bg]": "Задържа прозорец, който очаква отговор (например заявка за парола), пред приложенията на цял екран",
+        "Description[ca]": "Manté una finestra que espera una resposta, com ara una sol·licitud de contrasenya, davant d'aplicacions de pantalla completa",
+        "Description[cs]": "Udržuje okno, které čeká na odpověď (například výzvu k zadání hesla), v popředí aplikací v režimu celé obrazovky",
+        "Description[he]": "שומר על חלון שממתין לתשובה, כגון בקשה לסיסמה, על פני יישומים במסך מלא",
+        "Description[nl]": "Houdt een venster dat op een antwoord wacht, zoals een wachtwoordprompt, op de voorgrond, zelfs bij apps in modus volledig-scherm.",
+        "Description[pt_BR]": "Mantém uma janela que aguarda uma resposta — como uma solicitação de senha — à frente de aplicativos em tela cheia",
+        "Description[ru]": "Показ окон, ожидающих ответа (например, запроса пароля), поверх полноэкранных приложений",
+        "Description[sl]": "Ohranja okno, ki čaka na odgovor – na primer poziv za vnos gesla – v ospredju pred aplikacijami v celozaslonskem načinu",
+        "Description[tr]": "Parola istemi gibi yanıt bekleyen bir pencereyi tam ekran uygulamaların önünde tutar",
+        "Description[uk]": "Утримує вікно, яке очікує на відповідь (наприклад, запит пароля), поверх повноекранних програм.",
         "EnabledByDefault": false,
         "Id": "bigscreendialogs",
         "License": "GPL-2.0-or-later",
-        "Name": "Bigscreen Dialogs"
+        "Name": "Bigscreen Dialogs",
+        "Name[bg]": "Диалогови прозорци на Bigscreen",
+        "Name[ca]": "Diàlegs de la Bigscreen",
+        "Name[cs]": "Dialogy Bigscreen",
+        "Name[he]": "חלוניות של מסכים גדולים",
+        "Name[nl]": "Bigscreen-dialogen",
+        "Name[pt_BR]": "Janelas do Bigscreen",
+        "Name[ru]": "Диалоговые окна Bigscreen",
+        "Name[sl]": "Dialogi na velikem zaslonu",
+        "Name[tr]": "Büyükekran İletişim Kutuları",
+        "Name[uk]": "Діалогові вікна Bigscreen"
     },
     "X-Plasma-API": "javascript",
     "X-Plasma-MainScript": "code/main.js"
